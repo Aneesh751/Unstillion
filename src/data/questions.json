@@ -1,0 +1,3693 @@
+[
+  {
+    "id": "name-any-faction-or-civilisation-my93ewyl-7vgj0",
+    "category": "FACTIONS",
+    "text": "Name any faction or civilisation",
+    "hint": "",
+    "answers": [
+      {
+        "id": "cave-kingdom-my93ewyj-w0dbp",
+        "name": "Cave Kingdom",
+        "aliases": [
+          "arachnid",
+          "Arachnid empire",
+          "The Cave Kingdom",
+          "cave",
+          "Cave",
+          "arachnid kingdom"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "law-my93ewyk-4038w",
+        "name": "Law",
+        "aliases": [
+          "law",
+          "the Law",
+          "The Law",
+          "THE LAW",
+          "LAW"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "pirates-my93ewyk-km4pn",
+        "name": "Pirates",
+        "aliases": [
+          "jaden civilisation",
+          "the pirates",
+          "pirate civ",
+          "pirate civilisation"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "the-warriors-my93ewyk-vbzll",
+        "name": "The Warriors",
+        "aliases": [
+          "warriors",
+          "the warrior civilisation",
+          "warrior civilisation"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "eggchan-empire-my93ewyk-26dpx",
+        "name": "Eggchan Empire",
+        "aliases": [
+          "eggchan empire",
+          "the eggchan empire",
+          "the eggchan civilisation"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "bat-my93ewyk-4p3bs",
+        "name": "BAT",
+        "aliases": [
+          "bat",
+          "leowook"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "sculk-kingdom-my93ewyk-z6vrr",
+        "name": "Sculk Kingdom",
+        "aliases": [
+          "sculk",
+          "warden",
+          "warden civ",
+          "warden civilisation",
+          "sculk civilisation"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "tomb-hunters-my93ewyk-pmchq",
+        "name": "Tomb Hunters",
+        "aliases": [
+          "tomb",
+          "tomb raiders",
+          "tomb hunters"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "the-invis-mafia-my93ewyk-fh1b1",
+        "name": "The Invis Mafia",
+        "aliases": [
+          "mafia",
+          "invis mafia",
+          "The Mafia"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "verdaria-my93ewyk-9nnt1",
+        "name": "Verdaria",
+        "aliases": [
+          "verdaria"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "bandits-my93ewyk-splr5",
+        "name": "Bandits",
+        "aliases": [
+          "bandits",
+          "bandit civilisation",
+          "the bandit kingdom"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "end-trading-company-my93ewyk-p4a4f",
+        "name": "End Trading Company",
+        "aliases": [
+          "end traders"
+        ],
+        "rarity": "Unstable",
+        "points": 100
+      },
+      {
+        "id": "capital-city-police-my93ewyk-ega0j",
+        "name": "Capital City Police",
+        "aliases": [
+          "capital city police"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "spawn-civilsation-my93ewyk-pzuec",
+        "name": "Spawn Civilsation",
+        "aliases": [
+          "spawn"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "wemmbu-s-civilisation-my93ewyl-n8zkw",
+        "name": "Wemmbu's Civilisation",
+        "aliases": [
+          "wemmbu",
+          "wemmbu's kingdom",
+          "wemmbu civilisation"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "the-mist-my93ewyl-qbgmu",
+        "name": "The Mist",
+        "aliases": [
+          "Mist",
+          "mist",
+          "the mist",
+          "mist civilsation"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "cindercrest-my93ewyl-byil9",
+        "name": "Cindercrest",
+        "aliases": [
+          "Cindercrest",
+          "cindercrest",
+          "saparata"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "merchant-city-knights-my95ekn7-phpqi",
+        "name": "Merchant City Knights",
+        "aliases": [
+          "merchant",
+          "merchant knights",
+          "merchant city"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "the-nether-kingdom-my95ekn7-tq9gc",
+        "name": "The Nether Kingdom",
+        "aliases": [
+          "Clownpierce's Civilisation",
+          "clownpierce",
+          "nether",
+          "nether civilisation"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "wraiths-my95hu8g-rj22m",
+        "name": "Wraiths",
+        "aliases": [
+          "wraith",
+          "wraiths",
+          "the wraiths",
+          "the wraith"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "tomb-guardians-my95hu8g-ggapm",
+        "name": "Tomb Guardians",
+        "aliases": [
+          "tomb guards",
+          "mafia guards"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "turtle-civilisation-my95lpna-z5kfn",
+        "name": "Turtle Civilisation",
+        "aliases": [
+          "turtle",
+          "turtle civ",
+          "turtle kingdom"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "farlands-civilisation-my95lpna-ap2zf",
+        "name": "Farlands Civilisation",
+        "aliases": [
+          "farlands",
+          "farlands civ",
+          "farlands civilisation"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "monarch-civilisation-my95my8o-29m3w",
+        "name": "Monarch Civilisation",
+        "aliases": [
+          "monarchs",
+          "monarch",
+          "the monarch",
+          "the monarchs"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "tree-civilisation-my95xeei-0raww",
+        "name": "Tree Civilisation",
+        "aliases": [
+          "tree civ",
+          "tree"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "guardian-city-my95xeei-0prw1",
+        "name": "Guardian City",
+        "aliases": [
+          "guardians",
+          "guardian city"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "windgrove-my95xeei-zjh3v",
+        "name": "Windgrove",
+        "aliases": [
+          "windgrove"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "soulkeepers-my95xeei-1npif",
+        "name": "Soulkeepers",
+        "aliases": [
+          "underworld civ",
+          "underworld",
+          "soulkeeper",
+          "soulkeeper civilisation"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "the-resistance-my960m89-6ztfc",
+        "name": "The Resistance",
+        "aliases": [
+          "resistance",
+          "the resistance"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "zam-empire-my961mhx-qdcam",
+        "name": "Zam Empire",
+        "aliases": [
+          "princezam",
+          "zam civ",
+          "zam civilisation",
+          "princezam civilisation"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "snowlicker-clan-my969u45-k7axu",
+        "name": "Snowlicker Clan",
+        "aliases": [
+          "snowlicker",
+          "snow clan"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "sky-civilisation-my96rsbq-96o9r",
+        "name": "Sky Civilisation",
+        "aliases": [],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "the-wheat-kingdom-mybjfs47-5g2j5",
+        "name": "The Wheat Kingdom",
+        "aliases": [
+          "wheat",
+          "wheat civ",
+          "wheat civilisation",
+          "bread kingdom",
+          "bread civilisation"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "the-square-kingdom-mybjufnh-4e8iq",
+        "name": "The Square Kingdom",
+        "aliases": [
+          "square",
+          "square civ",
+          "the square civilisation",
+          "square civilisation"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "the-sleepy-nation-mybjufnh-o78fe",
+        "name": "The Sleepy Nation",
+        "aliases": [
+          "sleepy kingdom",
+          "sleepy",
+          "sleepy civ.",
+          "sleepy civlilisation"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "advanced-civilisation-mybjufnh-fb3cq",
+        "name": "Advanced Civilisation",
+        "aliases": [
+          "advanced",
+          "parrot civ",
+          "parrots new civ",
+          "parrot kingdom",
+          "parrots new civilisation",
+          "parrots new kingdom"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "luminaria-mybjufnh-9v90r",
+        "name": "Luminaria",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "neverworm-mybjufnh-x4ghk",
+        "name": "Neverworm",
+        "aliases": [
+          "worm civ",
+          "worm kingdom",
+          "worm civilisation"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "ocean-rangers-mybjufnh-1ktnr",
+        "name": "Ocean Rangers",
+        "aliases": [
+          "ocean",
+          "rangers",
+          "sea rangers",
+          "ocean bandits"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "frog-island-mybjufnh-hxg0c",
+        "name": "Frog Island",
+        "aliases": [
+          "frog",
+          "frog civilisation",
+          "frog kingdom",
+          "frog civ"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "horace-s-civilisation-mybjufnh-xsxyq",
+        "name": "Horace's Civilisation",
+        "aliases": [
+          "horace civ",
+          "horace kingdom"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "district-13-mybjufnh-3b5ex",
+        "name": "District 13",
+        "aliases": [
+          "13"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "canary-civilisation-mybjufnh-n9qtg",
+        "name": "Canary Civilisation",
+        "aliases": [
+          "canary",
+          "bird"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      }
+    ]
+  },
+  {
+    "id": "name-an-exploit-documented-on-the-unstable-smp",
+    "category": "EXPLOITS",
+    "text": "Name an exploit or broken mechanic documented on the Unstable SMP",
+    "hint": "Think of glitches, duplication methods, unusual item behaviour and world manipulation.",
+    "answers": [
+      {
+        "id": "exp-protection-combination",
+        "name": "Protection Enchantment Combination Glitch",
+        "aliases": [
+          "protection enchant glitch",
+          "protection combination",
+          "glitched armour sets"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "exp-shulker-dupe",
+        "name": "Anvil + Full Inventory Shulker Dupe",
+        "aliases": [
+          "anvil shulker dupe",
+          "full inventory shulker dupe",
+          "shulker duplication"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "exp-portal-slicing",
+        "name": "Portal Slicing",
+        "aliases": [
+          "portal slice"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "exp-totem-stacking",
+        "name": "Totem Stacking",
+        "aliases": [
+          "totem stack glitch"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "exp-tipped-arrow-renaming",
+        "name": "Tipped Arrow Renaming Glitch",
+        "aliases": [
+          "tipped arrow rename glitch"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "exp-multishot-crossbow",
+        "name": "Multishot Crossbow Storage",
+        "aliases": [
+          "multishot piercing crossbow"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "exp-brewing-stand",
+        "name": "Brewing Stand 2 Million Bottle Attempt",
+        "aliases": [
+          "2 million bottle attempt",
+          "brewing stand bottle exploit"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "exp-piston-duplication",
+        "name": "Piston-Based Duplication Attempt",
+        "aliases": [
+          "piston duplication"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "exp-weaponless-mobs",
+        "name": "Weaponless Mobs",
+        "aliases": [
+          "weaponless mob glitch"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "exp-mob-duplication",
+        "name": "Mob Duplication Attempt (End)",
+        "aliases": [
+          "end mob duplication"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "exp-block-data-loss",
+        "name": "Block Data Loss Glitch",
+        "aliases": [
+          "block entity data loss"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "exp-world-tearing",
+        "name": "World Tearing",
+        "aliases": [
+          "world tear"
+        ],
+        "rarity": "Unstable",
+        "points": 100
+      },
+      {
+        "id": "exp-arrow-tracking",
+        "name": "Arrow Entity Tracking",
+        "aliases": [
+          "arrow tracking"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "exp-totem-stasis",
+        "name": "Totem of Undying Stasis Chamber",
+        "aliases": [
+          "totem stasis chamber",
+          "totem stasis"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "exp-invisibility-nbt",
+        "name": "Invisibility Glitch (NBT Overload)",
+        "aliases": [
+          "nbt invisibility glitch",
+          "invisibility nbt overload"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "exp-hidden-observer",
+        "name": "Hidden Observer Technique",
+        "aliases": [
+          "hidden observer"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "exp-wireless-redstone",
+        "name": "Wireless Redstone",
+        "aliases": [
+          "wireless redstone glitch"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      }
+    ]
+  },
+  {
+    "id": "name-a-player-involved-in-a-chunk-ban-incident",
+    "category": "CHUNK BAN HISTORY",
+    "text": "Name a player involved in a chunk-ban incident",
+    "hint": "Think of the people trapped, the people building the bans and the rescue attempts.",
+    "answers": [
+      {
+        "id": "cb-spoke",
+        "name": "SpokeIsHere",
+        "aliases": [
+          "spoke"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "cb-princezam",
+        "name": "PrinceZam",
+        "aliases": [
+          "zam"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "cb-wemmbu",
+        "name": "Wemmbu",
+        "aliases": [],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "cb-squiddo",
+        "name": "Squiddo",
+        "aliases": [
+          "the real squiddo"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "cb-parrot",
+        "name": "ParrotX2",
+        "aliases": [
+          "parrot"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "cb-wifies",
+        "name": "Wifies",
+        "aliases": [],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "cb-derapchu",
+        "name": "Derapchu",
+        "aliases": [],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "cb-fantst",
+        "name": "Fantst",
+        "aliases": [],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "cb-jumperwho",
+        "name": "JumperWho",
+        "aliases": [
+          "jumper"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "cb-rekrap",
+        "name": "Rekrap2",
+        "aliases": [
+          "rekrap"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "cb-kenadian",
+        "name": "Kenadian",
+        "aliases": [
+          "_kenadian_"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "cb-flame",
+        "name": "FlameFrags",
+        "aliases": [
+          "flame"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "cb-spongs",
+        "name": "Spongs",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "cb-jaden",
+        "name": "Jaden_MAN",
+        "aliases": [
+          "jaden"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "cb-pangi",
+        "name": "Pangi",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "cb-clown",
+        "name": "ClownPierce",
+        "aliases": [
+          "clown"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "cb-boosfer",
+        "name": "Boosfer",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "cb-cristalit",
+        "name": "Cristalit",
+        "aliases": [],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "cb-mapicc",
+        "name": "Mapicc",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "cb-eggchan",
+        "name": "Eggchan",
+        "aliases": [
+          "egg"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "cb-horace",
+        "name": "Horace_Altman",
+        "aliases": [
+          "horace altman"
+        ],
+        "rarity": "Unstable",
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": "name-a-player-involved-in-a-totem-stasis-chamber-story",
+    "category": "STASIS TECHNOLOGY",
+    "text": "Name a player who's seen using, making or using a totem stasis chamber",
+    "hint": "Think of any time a relevant player's been teleported away once their totem has been popped",
+    "answers": [
+      {
+        "id": "ts-ferremc",
+        "name": "FerreMC",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "ts-wemmbu",
+        "name": "Wemmbu",
+        "aliases": [],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "ts-princezam",
+        "name": "PrinceZam",
+        "aliases": [
+          "zam"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "ts-eggchan",
+        "name": "Eggchan",
+        "aliases": [
+          "egg"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "ts-pangi",
+        "name": "Pangi",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "ts-ajthebold",
+        "name": "AJTHEBOLD",
+        "aliases": [
+          "aj the bold",
+          "aj"
+        ],
+        "rarity": "Unstable",
+        "points": 100
+      },
+      {
+        "id": "ts-wifies",
+        "name": "Wifies",
+        "aliases": [],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "ts-parrot",
+        "name": "ParrotX2",
+        "aliases": [
+          "parrot"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "ts-jamato",
+        "name": "JamatoP",
+        "aliases": [
+          "jamato"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "ts-spoke",
+        "name": "SpokeIsHere",
+        "aliases": [
+          "spoke"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "wyll-myalligf-2zevm",
+        "name": "Wyll_",
+        "aliases": [
+          "wyll",
+          "will"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "pestopasta-myalligf-wsdbo",
+        "name": "PestoPasta",
+        "aliases": [
+          "pesto"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "theobaldthebird-mybqt7vz-gab60",
+        "name": "TheobaldTheBird",
+        "aliases": [
+          "theo",
+          "theobald"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      }
+    ]
+  },
+  {
+    "id": "name-a-player-mentioned-in-the-law-prison-episode",
+    "category": "EPISODE HISTORY",
+    "text": "Name a player mentioned in Wemmbu's LAW prison episode",
+    "hint": "Think of the prisoners, guards, LAW members and visitors.",
+    "answers": [
+      {
+        "id": "pr-wemmbu",
+        "name": "Wemmbu",
+        "aliases": [],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "pr-flame",
+        "name": "FlameFrags",
+        "aliases": [
+          "flame"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "pr-lettuce",
+        "name": "LettuceK",
+        "aliases": [
+          "lettuce"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "pr-deputy-ace",
+        "name": "Deputy_Ace",
+        "aliases": [
+          "deputy ace",
+          "ace"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "pr-princezam",
+        "name": "PrinceZam",
+        "aliases": [
+          "zam"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "pr-baablu",
+        "name": "Baablu",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "pr-fantst",
+        "name": "Fantst",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "pr-lopezz",
+        "name": "Lopezz",
+        "aliases": [],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "pr-th3blurpinstein",
+        "name": "Th3Blurpinstein",
+        "aliases": [
+          "blurp",
+          "blurpenstein"
+        ],
+        "rarity": "Unstable",
+        "points": 100
+      },
+      {
+        "id": "pr-french-remy",
+        "name": "French_Remy23",
+        "aliases": [
+          "french remy"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "pr-spoke",
+        "name": "SpokeIsHere",
+        "aliases": [
+          "spoke"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "pr-icypuffs",
+        "name": "IcyPuffs0841",
+        "aliases": [
+          "icypuffs"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "pr-slimebob",
+        "name": "SlimebobGottem_",
+        "aliases": [
+          "slimebob gottem"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "pr-beetexplorer",
+        "name": "BeetExplorer7",
+        "aliases": [
+          "mr beets",
+          "beet explorer"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "sargelaw-mybq2t56-j5lqp",
+        "name": "SargeLaw_",
+        "aliases": [
+          "sarge",
+          "sarge law"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "sargeraxby-mybq2t56-y76hh",
+        "name": "SargeRaxby",
+        "aliases": [
+          "raxby",
+          "sargeraxby",
+          "sarge raxby"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      }
+    ]
+  },
+  {
+    "id": "name-an-item-found-in-the-sunken-empire",
+    "category": "SUNKEN EMPIRE",
+    "text": "Name an item found in the Sunken Empire's treasure",
+    "hint": "Think of the treasure stored inside DavyJones7's central temple.",
+    "answers": [
+      {
+        "id": "se-gold-blocks",
+        "name": "Gold Blocks",
+        "aliases": [
+          "gold block"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "se-netherite-armour",
+        "name": "Netherite Armour",
+        "aliases": [
+          "netherite armor"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "se-netherite-tools",
+        "name": "Netherite Tools",
+        "aliases": [],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "se-dragon-heads",
+        "name": "Dragon Heads",
+        "aliases": [
+          "dragon head"
+        ],
+        "rarity": "Unstable",
+        "points": 100
+      },
+      {
+        "id": "se-turtle-shells",
+        "name": "Turtle Shells",
+        "aliases": [
+          "turtle shell"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "se-emeralds",
+        "name": "Emeralds",
+        "aliases": [
+          "emerald"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "se-diamonds",
+        "name": "Diamonds",
+        "aliases": [
+          "diamond"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "se-iron-ingots",
+        "name": "Iron Ingots",
+        "aliases": [
+          "iron ingot"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "se-exp-bottles",
+        "name": "Experience Bottles",
+        "aliases": [
+          "xp bottles",
+          "experience bottle"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "se-golden-apples",
+        "name": "Golden Apples",
+        "aliases": [
+          "golden apple",
+          "gapples"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "se-golden-carrots",
+        "name": "Golden Carrots",
+        "aliases": [
+          "golden carrot"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "se-water-breathing",
+        "name": "Water Breathing Potions",
+        "aliases": [
+          "water breathing potion"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      }
+    ]
+  },
+  {
+    "id": "name-a-player-mentioned-in-nufulis-bat-story",
+    "category": "B.A.T HISTORY",
+    "text": "Name a player mentioned in Nufuli's B.A.T storyline",
+    "hint": "Think of B.A.T members, targets, allies and enemies.",
+    "answers": [
+      {
+        "id": "bat-nufuli",
+        "name": "Nufuli",
+        "aliases": [],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "bat-leowook",
+        "name": "Leow0ok",
+        "aliases": [
+          "leo",
+          "leowook"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "bat-parrot",
+        "name": "ParrotX2",
+        "aliases": [
+          "parrot"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "bat-itzrealme",
+        "name": "ItzRealMe",
+        "aliases": [
+          "itz real me"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "bat-mrcube",
+        "name": "MrCube6",
+        "aliases": [
+          "mr cube",
+          "cube"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "bat-jumper",
+        "name": "JumperWho",
+        "aliases": [
+          "jumper"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "bat-flame",
+        "name": "FlameFrags",
+        "aliases": [
+          "flame"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "bat-tru",
+        "name": "TruOriginal",
+        "aliases": [
+          "tru original"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "bat-derapchu",
+        "name": "Derapchu",
+        "aliases": [],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "bat-r4trick",
+        "name": "R4trick",
+        "aliases": [],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "bat-fin",
+        "name": "Fin",
+        "aliases": [],
+        "rarity": "Unstable",
+        "points": 100
+      },
+      {
+        "id": "bat-director",
+        "name": "The Director",
+        "aliases": [
+          "director"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "spokeishere-mybq3zek-w503h",
+        "name": "SpokeIsHere",
+        "aliases": [
+          "spoke"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      }
+    ]
+  },
+  {
+    "id": "civil-war-participant",
+    "category": "THE CIVIL WAR",
+    "text": "Name a player involved in the Civil War",
+    "hint": "Think of the kings, commanders, fighters and people caught up in the conflict.",
+    "answers": [
+      {
+        "id": "cw-parrot",
+        "name": "ParrotX2",
+        "aliases": [
+          "parrot"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "cw-wemmbu",
+        "name": "Wemmbu",
+        "aliases": [],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "cw-flame",
+        "name": "FlameFrags",
+        "aliases": [
+          "flame"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "cw-saparata",
+        "name": "Saparata",
+        "aliases": [],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "cw-arachnid",
+        "name": "Arachn1d",
+        "aliases": [
+          "arachnid"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "cw-eggchan",
+        "name": "Eggchan",
+        "aliases": [
+          "egg"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "cw-lomedy",
+        "name": "Lomedy",
+        "aliases": [],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "cw-spongs",
+        "name": "Spongs",
+        "aliases": [],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "cw-yungyx",
+        "name": "Yungyx",
+        "aliases": [],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "cw-jaden",
+        "name": "Jaden_MAN",
+        "aliases": [
+          "jaden"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "cw-shoebilly",
+        "name": "ShoeBilly_",
+        "aliases": [
+          "shoebilly"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "cw-sarge",
+        "name": "SargeLAW",
+        "aliases": [
+          "sarge law"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "cw-reina",
+        "name": "ReinaDrop",
+        "aliases": [
+          "reina"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "cw-theobald",
+        "name": "TheobaldTheBird",
+        "aliases": [
+          "theobald",
+          "theo"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "cw-fymada",
+        "name": "Fymada",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "cw-codmaster",
+        "name": "Codmaster",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "cw-twirps",
+        "name": "Twirps",
+        "aliases": [],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "cw-teamkalal",
+        "name": "TeamKalal",
+        "aliases": [],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "cw-danchogold",
+        "name": "DanchoGold",
+        "aliases": [
+          "dancho"
+        ],
+        "rarity": "Unstable",
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": "terminus-character",
+    "category": "REBIRTH ARC",
+    "text": "Name someone connected to Terminus",
+    "hint": "Think of the prisoners, guards, architects and people involved in the prison raid.",
+    "answers": [
+      {
+        "id": "term-flame",
+        "name": "FlameFrags",
+        "aliases": [
+          "flame"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "term-skrilley",
+        "name": "NotSkrilley",
+        "aliases": [
+          "skrilley"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "term-lettuce",
+        "name": "LettuceK",
+        "aliases": [
+          "lettuce"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "term-shoebilly",
+        "name": "ShoeBilly_",
+        "aliases": [
+          "shoebilly"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "term-spongs",
+        "name": "Spongs",
+        "aliases": [],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "term-cloudwatch",
+        "name": "Cloudwatch",
+        "aliases": [
+          "cloud"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "term-flowtives",
+        "name": "Flowtives",
+        "aliases": [],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "term-saparata",
+        "name": "Saparata",
+        "aliases": [],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "term-bannerburger",
+        "name": "BannerBurger",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "term-waylonblade",
+        "name": "Waylonblade",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "term-paperlad",
+        "name": "paperlad",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "term-hungrysoup",
+        "name": "Hungrysoup1293",
+        "aliases": [
+          "hungry soup"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "term-dreamroyal",
+        "name": "DreamRoyal101",
+        "aliases": [
+          "dream royal"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "term-orioncat",
+        "name": "OrionCat",
+        "aliases": [
+          "orion cat"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "term-morrow",
+        "name": "Morr0w_",
+        "aliases": [
+          "morrow"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "term-antag",
+        "name": "Antaggg",
+        "aliases": [
+          "antag"
+        ],
+        "rarity": "Unstable",
+        "points": 100
+      },
+      {
+        "id": "term-alix",
+        "name": "Alix49",
+        "aliases": [
+          "alix"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      }
+    ]
+  },
+  {
+    "id": "dimensional-war-participant",
+    "category": "DIMENSIONAL WAR",
+    "text": "Name someone involved in the Dimensional War",
+    "hint": "Think of the leaders, fighters and plot relevant people involved in the Nether, End and Overworld conflict.",
+    "answers": [
+      {
+        "id": "dw-spoke",
+        "name": "SpokeIsHere",
+        "aliases": [
+          "spoke"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "dw-clown",
+        "name": "ClownPierce",
+        "aliases": [
+          "clown"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "dw-flame",
+        "name": "FlameFrags",
+        "aliases": [
+          "flame"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "dw-parrot",
+        "name": "ParrotX2",
+        "aliases": [
+          "parrot"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "dw-saparata",
+        "name": "Saparata",
+        "aliases": [
+          "saparata"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "dw-lettuce",
+        "name": "LettuceK",
+        "aliases": [
+          "lettuce"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "dw-theobald",
+        "name": "TheobaldTheBird",
+        "aliases": [
+          "theobald",
+          "theo"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "dw-reina",
+        "name": "ReinaDrop",
+        "aliases": [
+          "reina"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "dw-morrow",
+        "name": "Morr0w_",
+        "aliases": [
+          "morrow"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "dw-skrilley",
+        "name": "NotSkrilley",
+        "aliases": [
+          "skrilley",
+          "skrilly",
+          "notskrilly"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "dw-shelldon",
+        "name": "Shelldon",
+        "aliases": [
+          "shell"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "dw-birchington",
+        "name": "Birchington",
+        "aliases": [
+          "birch"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "dw-slicee",
+        "name": "Slicee",
+        "aliases": [
+          "slice"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "dw-jumper",
+        "name": "JumperWho",
+        "aliases": [
+          "jumper"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "dw-wemmbu",
+        "name": "Wemmbu",
+        "aliases": [
+          "wemmbu"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "dw-eggchan",
+        "name": "Eggchan",
+        "aliases": [
+          "egg"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "ferrremc-myalrg59-rc751",
+        "name": "FerrreMC_",
+        "aliases": [
+          "ferre"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "emberrat-myalrg59-ni5hq",
+        "name": "EmberRat",
+        "aliases": [
+          "ember"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "mugm-myalrg59-zrh0v",
+        "name": "Mugm_",
+        "aliases": [
+          "mugm"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "th4ra-myalrg59-tvk05",
+        "name": "Th4ra",
+        "aliases": [
+          "Minthara",
+          "thara",
+          "th4ra",
+          "minth4ra"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "commander-myals8yj-os6yz",
+        "name": "Commander",
+        "aliases": [
+          "underscore"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "pestopasta-mybqn7en-6995s",
+        "name": "PestoPasta",
+        "aliases": [
+          "pesto",
+          "pasta"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "torrinthetitan-mybqn7en-mac87",
+        "name": "TorrinTheTitan",
+        "aliases": [
+          "torrin",
+          "triple t"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "atlasthebrave-mybqotoc-uhf25",
+        "name": "AtlasTheBrave",
+        "aliases": [
+          "atlas"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "freyathewise-mybqotoc-8bg02",
+        "name": "FreyaTheWise",
+        "aliases": [
+          "freya"
+        ],
+        "rarity": "Unstable",
+        "points": 100
+      },
+      {
+        "id": "ten-mybrq4il-9c9zt",
+        "name": "Ten",
+        "aliases": [
+          "ten"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "grymworks-mybrq4il-49nnm",
+        "name": "Grymworks_",
+        "aliases": [
+          "grim",
+          "grimworks",
+          "grym"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      }
+    ]
+  },
+  {
+    "id": "name-a-named-weapon-from-the-unstable-smp",
+    "category": "NAMED WEAPONS",
+    "text": "Name a named weapon, tool or armour piece from Unstable",
+    "hint": "Think of any named weapons, or tools",
+    "answers": [
+      {
+        "id": "named-gambit",
+        "name": "Gambit",
+        "aliases": [
+          "wemmbus mace"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "named-crucible",
+        "name": "Crucible",
+        "aliases": [
+          "wemmbus other mace"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "named-vengeance",
+        "name": "Vengeance",
+        "aliases": [
+          "spokes mace"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "named-manespear",
+        "name": "Manespear",
+        "aliases": [
+          "mane spear"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "named-how-did-you-die",
+        "name": "How did you die to me",
+        "aliases": [
+          "how did you die to me bow"
+        ],
+        "rarity": "Unstable",
+        "points": 100
+      },
+      {
+        "id": "knightfall-myalever-zksqe",
+        "name": "Knightfall",
+        "aliases": [
+          "nightfall"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "incenerator-myalever-7e3n2",
+        "name": "Incenerator",
+        "aliases": [
+          "flamefrags mace"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "pyromania-myalever-j8sp0",
+        "name": "Pyromania",
+        "aliases": [
+          "flamefrags crossbow"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "fragger-myalever-e6kgu",
+        "name": "Fragger",
+        "aliases": [
+          "flamefrags sword"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "sunder-myalever-3gkb5",
+        "name": "Sunder",
+        "aliases": [
+          "wemmbu sword"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "nightrider-myalever-9kamp",
+        "name": "Nightrider",
+        "aliases": [
+          "wemmbus sword"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "stab-shot-myalever-952r7",
+        "name": "Stab Shot",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "nuke-shot-myalever-v237z",
+        "name": "Nuke Shot",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "pigaxe-myalever-xe1qk",
+        "name": "Pigaxe",
+        "aliases": [
+          "spokes pickaxe"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "executioner-myalever-s207d",
+        "name": "Executioner",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "karma-myalever-d6a04",
+        "name": "Karma",
+        "aliases": [],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "anchor-myalever-p6hlv",
+        "name": "Anchor",
+        "aliases": [],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "resolve-myalfqib-12i9r",
+        "name": "Resolve",
+        "aliases": [],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "it-s-all-yours-myaliweo-aktw4",
+        "name": "It's all yours",
+        "aliases": [],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "ctrl-myaliweo-vysnp",
+        "name": "Ctrl",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "alt-myaliweo-u0c10",
+        "name": "Alt",
+        "aliases": [],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "del-myaliweo-razd8",
+        "name": "Del",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "esc-myaliweo-30pun",
+        "name": "Esc",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      }
+    ]
+  },
+  {
+    "id": "name-a-machine-or-contraption-used-as-a-weapon",
+    "category": "WEAPON TECHNOLOGY",
+    "text": "Name a machine or contraption used as a weapon",
+    "hint": "Think cannons, automated machines and unusual redstone weapons.",
+    "answers": [
+      {
+        "id": "machine-orbital-strike",
+        "name": "Orbital Strike Cannon",
+        "aliases": [
+          "orbital cannon",
+          "orbital strike"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "machine-pearl-cannon",
+        "name": "Pearl Cannon",
+        "aliases": [
+          "pearl cannons"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "machine-arrow-cannon",
+        "name": "Arrow Cannon",
+        "aliases": [
+          "arrow cannons"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "machine-wolf-summoning",
+        "name": "Wolf Summoning Machine",
+        "aliases": [
+          "orbital dog cannon",
+          "dog cannon",
+          "wolf cannon"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "machine-bomber-plane",
+        "name": "Bomber Plane",
+        "aliases": [
+          "bomber planes",
+          "bomber"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "machine-orbital-wither",
+        "name": "Orbital Wither Cannon",
+        "aliases": [
+          "wither cannon",
+          "orbital wither"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "machine-orbital-mob",
+        "name": "Orbital Mob Cannon",
+        "aliases": [
+          "mob cannon"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "machine-automatic-pearl",
+        "name": "Orbital Automatic Pearl Launching Contraption",
+        "aliases": [
+          "orbital automatic pearl launcher",
+          "automatic pearl launching contraption",
+          "pearl launching contraption"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "blimp-myaltqzl-r3tom",
+        "name": "Blimp",
+        "aliases": [
+          "airship"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "nether-naval-warships-myaltqzl-aj42n",
+        "name": "Nether Naval Warships",
+        "aliases": [
+          "nether ships",
+          "ships",
+          "warships",
+          "ship",
+          "warship",
+          "boat"
+        ],
+        "rarity": "Unstable",
+        "points": 100
+      },
+      {
+        "id": "orbital-warden-cannon-myao6hf4-pol8r",
+        "name": "Orbital Warden Cannon",
+        "aliases": [
+          "warden cannon",
+          "warden orbital",
+          "warden"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "orbital-turtle-cannon-mybk2k52-yzmlu",
+        "name": "Orbital Turtle Cannon",
+        "aliases": [
+          "turtle cannon"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "nether-portal-tnt-minecarts-mybk2k52-6cova",
+        "name": "Nether Portal TNT Minecarts",
+        "aliases": [
+          "nether tnt minecarts",
+          "tnt minecarts",
+          "nether minecarts"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "the-world-destroyer-mybqibpf-25z5f",
+        "name": "The World Destroyer",
+        "aliases": [
+          "tens machine",
+          "ten"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "player-launchers-mybro4ah-w14u4",
+        "name": "Player Launchers",
+        "aliases": [
+          "player launchers"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      }
+    ]
+  },
+  {
+    "id": "name-an-antagonist",
+    "category": "CHARACTER ROLES",
+    "text": "Name an antagonist from the Unstable Universe",
+    "hint": "Think of the enemies, villains, rivals and major threats across the different arcs.",
+    "answers": [
+      {
+        "id": "antaggg",
+        "name": "Antaggg",
+        "aliases": [
+          "antag"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "arachn1d",
+        "name": "Arachn1d",
+        "aliases": [
+          "arachnid"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "ashswag",
+        "name": "Ashswag",
+        "aliases": [
+          "ashswagg"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "boosfer",
+        "name": "Boosfer",
+        "aliases": [],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "clownpierce",
+        "name": "ClownPierce",
+        "aliases": [
+          "clown"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "deputy-ace",
+        "name": "Deputy Ace",
+        "aliases": [
+          "deputy_ace",
+          "deputyace"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "ferremc",
+        "name": "FerreMC",
+        "aliases": [
+          "ferre"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "jaden-man",
+        "name": "Jaden_MAN",
+        "aliases": [
+          "jaden",
+          "jadenman"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "jamatop",
+        "name": "JamatoP",
+        "aliases": [
+          "jamato"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "leow0ok",
+        "name": "Leow0ok",
+        "aliases": [
+          "leowook"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "lettucek",
+        "name": "LettuceK",
+        "aliases": [
+          "lettuce"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "mrcube6",
+        "name": "MrCube6",
+        "aliases": [
+          "mr cube"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "princezam",
+        "name": "PrinceZam",
+        "aliases": [
+          "zam"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "reddoons",
+        "name": "Reddoons",
+        "aliases": [
+          "reddoon"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "saparata",
+        "name": "Saparata",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "sharpness",
+        "name": "Sharpness",
+        "aliases": [
+          "conexion"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "shoebilly",
+        "name": "ShoeBilly_",
+        "aliases": [
+          "shoebilly"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "the-god-of-war",
+        "name": "TheG0dofWar",
+        "aliases": [
+          "thegodofwar",
+          "god of war"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "truoriginal",
+        "name": "TruOriginal",
+        "aliases": [
+          "tru original",
+          "tru"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "wifies",
+        "name": "Wifies",
+        "aliases": [
+          "twifies"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "yungyx",
+        "name": "Yungyx",
+        "aliases": [
+          "yungy"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "thelobsterman-mybql81n-qd22q",
+        "name": "TheLobsterMan",
+        "aliases": [
+          "lobster man"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "spokeishere-mybql81n-vutcx",
+        "name": "SpokeIsHere",
+        "aliases": [
+          "spoke"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "cloudwatch-mybql81n-0f9l9",
+        "name": "CloudWatch",
+        "aliases": [
+          "cloudwatch",
+          "cloud"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "wyll-mybqrmqi-bxi9s",
+        "name": "WyLL_",
+        "aliases": [
+          "will",
+          "wyll"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "fantst-mybqrmqi-ukhig",
+        "name": "Fantst",
+        "aliases": [
+          "fanst",
+          "fants"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "baablu-mybqrmqi-cqbha",
+        "name": "Baablu",
+        "aliases": [
+          "bablu",
+          "babloo"
+        ],
+        "rarity": "Unstable",
+        "points": 100
+      },
+      {
+        "id": "agyle-mybqtpgn-ssv03",
+        "name": "Agyle",
+        "aliases": [
+          "agile"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "theoathbinder-mybqu2e0-0lexq",
+        "name": "TheOathBinder",
+        "aliases": [
+          "oathbinder"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      }
+    ]
+  },
+  {
+    "id": "test-my93pcjj-10q4n",
+    "category": "NAMES",
+    "text": "Name any relevant character's pet",
+    "hint": "",
+    "answers": [
+      {
+        "id": "test-my93pcjj-brw6l",
+        "name": "George Junior",
+        "aliases": [
+          "george",
+          "george jr",
+          "George jr",
+          "geourge Junior"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "raphael-my96np31-mj7k7",
+        "name": "Raphael",
+        "aliases": [
+          "rafael",
+          "raphael"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "sky-my96np31-p10ny",
+        "name": "Sky",
+        "aliases": [
+          "sky"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "ashen-my96np31-8vfep",
+        "name": "Ashen",
+        "aliases": [
+          "ashen"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "helios-my96np31-053bz",
+        "name": "Helios",
+        "aliases": [
+          "helios"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "dingus-my96np31-ul8e8",
+        "name": "Dingus",
+        "aliases": [
+          "dingus"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "morasha-my96np32-32zg6",
+        "name": "Morasha",
+        "aliases": [
+          "morasha"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "orcchop-my96np32-ycfto",
+        "name": "OrcChop",
+        "aliases": [
+          "orcchop"
+        ],
+        "rarity": "Unstable",
+        "points": 100
+      }
+    ]
+  },
+  {
+    "id": "test-my93pgzb-l0vs7",
+    "category": "General",
+    "text": "Name any Arc",
+    "hint": "",
+    "answers": [
+      {
+        "id": "test-my93pgzb-uc6hc",
+        "name": "Invis Mafia Arc",
+        "aliases": [
+          "mafia arc",
+          "mafia",
+          "invis",
+          "invis mafia",
+          "the invis mafia",
+          "the mafia"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "law-arc-my96rjtj-47g5b",
+        "name": "Law Arc",
+        "aliases": [
+          "law",
+          "the law",
+          "LAW"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "exploit-arc-my96rjtj-eu9b0",
+        "name": "Exploit Arc",
+        "aliases": [
+          "exploit",
+          "exploits"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "empire-arc-my96rjtj-1pat0",
+        "name": "Empire Arc",
+        "aliases": [
+          "empire",
+          "empires"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "the-director-arc-my96rjtj-d90mt",
+        "name": "The Director Arc",
+        "aliases": [
+          "director",
+          "wifies"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "treasure-arc-my96rjtj-c8uwc",
+        "name": "Treasure Arc",
+        "aliases": [
+          "treasure"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "pirates-arc-my96rjtj-r49gp",
+        "name": "Pirates Arc",
+        "aliases": [
+          "pirates",
+          "the pirates"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "bat-arc-my96s92i-pqnfv",
+        "name": "BAT Arc",
+        "aliases": [
+          "bat"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "power-arc-my96wqfz-jxgvk",
+        "name": "Power Arc",
+        "aliases": [
+          "power"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "secret-base-arc-my96wqfz-07ku8",
+        "name": "Secret Base Arc",
+        "aliases": [
+          "secret base",
+          "base"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "fake-identity-arc-my96wqfz-arup9",
+        "name": "Fake Identity Arc",
+        "aliases": [
+          "secret identity",
+          "invisible knight"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "kingdoms-arc-my96wqfz-e1hiw",
+        "name": "Kingdoms Arc",
+        "aliases": [
+          "kingdoms"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "rebirth-arc-my96wqfz-skeq1",
+        "name": "Rebirth Arc",
+        "aliases": [
+          "rebirth"
+        ],
+        "rarity": "Unstable",
+        "points": 100
+      },
+      {
+        "id": "exile-arc-my96wqfz-mgnhi",
+        "name": "Exile Arc",
+        "aliases": [
+          "exile"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "prison-arc-my96wqfz-ups1u",
+        "name": "Prison Arc",
+        "aliases": [
+          "prison"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "warriors-arc-my96wqfz-nw6jp",
+        "name": "Warriors Arc",
+        "aliases": [
+          "warriors"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "missing-players-my96wqfz-f7lu7",
+        "name": "Missing Players",
+        "aliases": [
+          "missing players arc",
+          "missing players"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "end-civilisation-arc-my96wqfz-q606r",
+        "name": "End Civilisation Arc",
+        "aliases": [
+          "end civ",
+          "end civ arc",
+          "end civilisation"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "purgatory-arc-my96wqfz-5n3n0",
+        "name": "Purgatory Arc",
+        "aliases": [
+          "purgatory",
+          "null prison"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "civil-war-my96yg0h-mvagj",
+        "name": "Civil War",
+        "aliases": [
+          "civil war"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "dimensional-war-my96yg0h-bo5sm",
+        "name": "Dimensional War",
+        "aliases": [
+          "dimensional war",
+          "dimensional",
+          "dimension"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "farlands-arc-my96yg0h-4287m",
+        "name": "Farlands Arc",
+        "aliases": [
+          "farlands"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      }
+    ]
+  },
+  {
+    "id": "test-my93pkqz-401xd",
+    "category": "POIs",
+    "text": "Name a point of interest",
+    "hint": "A plot relevant structure, city, or physical area",
+    "answers": [
+      {
+        "id": "test-my93pkqz-e4n1p",
+        "name": "Spawn",
+        "aliases": [
+          "spawn"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "capital-city-my97cu22-eh351",
+        "name": "Capital City",
+        "aliases": [
+          "capital city"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "old-capital-city-my97cu22-vubld",
+        "name": "Old Capital City",
+        "aliases": [
+          "old capital city"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "merchant-city-my97cu22-h9gmu",
+        "name": "Merchant City",
+        "aliases": [
+          "merchant"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "minute-s-end-base-my97cu22-h6jsr",
+        "name": "Minute's End Base",
+        "aliases": [
+          "end base",
+          "end castle",
+          "minutetech end base"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "highwater-city-my97cu22-mls1z",
+        "name": "Highwater City",
+        "aliases": [
+          "highwater"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "newtopia-my97cu22-c52rk",
+        "name": "Newtopia",
+        "aliases": [
+          "newtopia",
+          "utopia"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "horace-s-kingdom-my97cu22-4xkzv",
+        "name": "Horace's Kingdom",
+        "aliases": [
+          "horace kingdom",
+          "horace"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "purgatory-my97cu22-6sho3",
+        "name": "Purgatory",
+        "aliases": [
+          "purgatory"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "steampunk-city-my97cu22-g52bh",
+        "name": "Steampunk City",
+        "aliases": [
+          "steampunk"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "house-of-clown-my97cu22-smyg3",
+        "name": "House of Clown",
+        "aliases": [
+          "clown house",
+          "clown's house"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "law-hq-my97cu22-qnz77",
+        "name": "Law HQ",
+        "aliases": [
+          "lawhq",
+          "law hq",
+          "law headquarters"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "law-base-my97cu22-q55qk",
+        "name": "Law Base",
+        "aliases": [
+          "law base",
+          "lawbase"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "null-capital-my97cu22-4l4ve",
+        "name": "Null Capital",
+        "aliases": [
+          "null capital"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "tomb-of-the-mafia-my97cu22-y51cj",
+        "name": "Tomb of the Mafia",
+        "aliases": [
+          "tomb",
+          "mafia tomb"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "jaden-s-castle-my97cu22-vnsbq",
+        "name": "Jaden's Castle",
+        "aliases": [
+          "jadens castle",
+          "jaden castle"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "atlantis-my97cu22-1ag69",
+        "name": "Atlantis",
+        "aliases": [
+          "atlantis"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "the-black-market-my97cu22-rq9jf",
+        "name": "The Black Market",
+        "aliases": [
+          "black market"
+        ],
+        "rarity": "Unstable",
+        "points": 100
+      },
+      {
+        "id": "soulkeeper-s-castle-my97cu22-f52bn",
+        "name": "Soulkeeper's Castle",
+        "aliases": [
+          "soulkeepers castle",
+          "soulkeepers",
+          "soulkeeper castle"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "the-forge-my97cu22-g5m0y",
+        "name": "The Forge",
+        "aliases": [
+          "forge"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "respite-myahi46m-f63pu",
+        "name": "Respite",
+        "aliases": [
+          "respite"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "citadel-myahi46m-gd8dc",
+        "name": "Citadel",
+        "aliases": [
+          "citadel",
+          "atheneum"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "the-tomb-myahi46m-wa80o",
+        "name": "The Tomb",
+        "aliases": [
+          "the tomb"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "wheat-kingdom-myahi46m-61h1o",
+        "name": "Wheat Kingdom",
+        "aliases": [
+          "wheat civ",
+          "wheat civilisation",
+          "bread"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "fort-feather-myahi46m-74mes",
+        "name": "Fort Feather",
+        "aliases": [
+          "fort",
+          "feather"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "ironclad-city-myahi46m-mbrx8",
+        "name": "Ironclad City",
+        "aliases": [
+          "ironclad"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "fort-magma-myahi46m-kp3hd",
+        "name": "Fort Magma",
+        "aliases": [
+          "fort magma",
+          "magma"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "the-snowy-forest-myahi46m-jcxwa",
+        "name": "The Snowy Forest",
+        "aliases": [
+          "forest",
+          "ghost forest",
+          "echo forest"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "proton-myahi46m-5cjw3",
+        "name": "Proton",
+        "aliases": [
+          "proton"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "terminus-myahi46n-awp9b",
+        "name": "Terminus",
+        "aliases": [
+          "terminus",
+          "cindercrest prison"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "kingdom-of-the-caves-myahi46n-zao7r",
+        "name": "Kingdom of the Caves",
+        "aliases": [
+          "arachnid",
+          "cave kingdom",
+          "caves"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "paragon-myahi46n-ecn1f",
+        "name": "Paragon",
+        "aliases": [
+          "paragon"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "northern-council-myahi46n-s8fyg",
+        "name": "Northern Council",
+        "aliases": [
+          "northern"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "mafia-base-myahi46n-ntoyw",
+        "name": "Mafia Base",
+        "aliases": [
+          "mafia hq"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "farlands-city-myahi46n-9px0c",
+        "name": "Farlands City",
+        "aliases": [
+          "farlands"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "princezam-city-myahi46n-qrtt8",
+        "name": "PrinceZam City",
+        "aliases": [
+          "zam city",
+          "zam civ",
+          "princezam",
+          "princezam civilisation"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "capitol-city-myahi46n-3fomn",
+        "name": "Capitol City",
+        "aliases": [
+          "capitol"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "wraith-s-island-myahi46n-7h6j7",
+        "name": "Wraith's Island",
+        "aliases": [
+          "wraith",
+          "wraith island"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "pirate-city-myahi46n-owdjq",
+        "name": "Pirate City",
+        "aliases": [
+          "jaden",
+          "jaden civ",
+          "jadenman civ"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "warden-empire-myahi46n-aymup",
+        "name": "Warden Empire",
+        "aliases": [
+          "warden"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "the-underworld-mybjzdzl-8v3g6",
+        "name": "The Underworld",
+        "aliases": [
+          "underworld"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "spire-mybjzdzl-4ga7p",
+        "name": "Spire",
+        "aliases": [
+          "spire"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "clown-s-prison-mybjzdzl-5we56",
+        "name": "Clown's Prison",
+        "aliases": [
+          "clown mining prison"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      }
+    ]
+  },
+  {
+    "id": "name-any-plot-relevant-character-mybrk744-bhvda",
+    "category": "DEATHS",
+    "text": "Name any plot relevant character's death",
+    "hint": "Think about any important player who's died",
+    "answers": [
+      {
+        "id": "branzycraft-mybrk744-q2xuq",
+        "name": "BranzyCraft",
+        "aliases": [
+          "Branzy"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "jadenman-mybrk744-xs7cq",
+        "name": "JadenMAN",
+        "aliases": [
+          "jaden"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "saparata-mybrk744-yyeco",
+        "name": "Saparata",
+        "aliases": [
+          "saps",
+          "saparata"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "4blaze-mybrk744-71cyj",
+        "name": "4Blaze",
+        "aliases": [
+          "blaze"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "arachn1d-mybrk744-tonnq",
+        "name": "Arachn1d",
+        "aliases": [
+          "arachnid"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "pestopasta2009-mybrk744-s0ivk",
+        "name": "PestoPasta2009",
+        "aliases": [
+          "pesto",
+          "pasta"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "boomie-mybrk744-9peai",
+        "name": "Boomie",
+        "aliases": [
+          "boomie"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "como-squad-mybrk744-52eus",
+        "name": "como_squad",
+        "aliases": [
+          "como",
+          "comosquad",
+          "como squad"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "deanthebean9-mybrk744-ttsd0",
+        "name": "Deanthebean9",
+        "aliases": [
+          "dean",
+          "dean the bean"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "wifies-mybrk744-m2nfo",
+        "name": "Wifies",
+        "aliases": [
+          "wifies",
+          "twifies"
+        ],
+        "rarity": "Untrimmed",
+        "points": 10
+      },
+      {
+        "id": "spepticle-mybrk744-yqa6r",
+        "name": "Spepticle",
+        "aliases": [
+          "spepticle"
+        ],
+        "rarity": "Copper",
+        "points": 15
+      },
+      {
+        "id": "deputy-ace-mybrk744-eorl6",
+        "name": "Deputy_Ace",
+        "aliases": [
+          "deputy",
+          "ace"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "v3n0m-mybrk744-cgt95",
+        "name": "V3N0M",
+        "aliases": [
+          "venom"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "mistrul-mybrk744-b76gb",
+        "name": "Mistrul",
+        "aliases": [
+          "mistrul"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "drmae-mybrk744-1it2z",
+        "name": "DrMae",
+        "aliases": [
+          "mae",
+          "doctor mae",
+          "dr mae"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "dukevael-mybrk744-o1myj",
+        "name": "DukeVael",
+        "aliases": [
+          "vael",
+          "duke"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "found2-mybrk744-qbjxv",
+        "name": "Found2",
+        "aliases": [
+          "found"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "geegeegamer-mybrk744-yyunb",
+        "name": "GeeGeeGamer",
+        "aliases": [
+          "gee gee",
+          "geegee",
+          "gee gee gamer"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "gunter-mybrk744-4wnyk",
+        "name": "Gunter",
+        "aliases": [
+          "gunter"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "hey-b1o-mybrk744-144zp",
+        "name": "hey_b1o",
+        "aliases": [
+          "hey",
+          "hey _bio",
+          "hey bio",
+          "hey b10",
+          "b10"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "ihavenom1c-mybrk744-jx0tx",
+        "name": "IhaveNoM1c",
+        "aliases": [
+          "no mic",
+          "nomic",
+          "i have no mic",
+          "ihavenomic"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "imajesticrose-mybrk744-oikcf",
+        "name": "IMajesticRose",
+        "aliases": [
+          "imajestic",
+          "rose",
+          "irose. majestic rose"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "lakerek-mybrk744-bksvm",
+        "name": "Lakerek",
+        "aliases": [
+          "lakerek"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "leow0ok-mybrk744-fs9r5",
+        "name": "Leow0ok",
+        "aliases": [
+          "leo",
+          "leowook",
+          "leowo0k"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "sargeraxby-mybrk744-6a12e",
+        "name": "SargeRaxby_",
+        "aliases": [
+          "raxby"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "kamp3-mybrk744-9r6n9",
+        "name": "Kamp3",
+        "aliases": [
+          "kamp"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "marlowww-mybrk744-3ppbb",
+        "name": "Marlowww",
+        "aliases": [
+          "marlow"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "nufuli-mybrk744-00ied",
+        "name": "Nufuli",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "naparizel-mybrk744-glyf2",
+        "name": "Naparizel",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "ouroboroid-mybrk744-d7kno",
+        "name": "Ouroboroid",
+        "aliases": [
+          "oroboroid"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "thelobsterman-mybrk744-vo8yw",
+        "name": "TheLobsterMan",
+        "aliases": [
+          "lobster man",
+          "lobster"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "paramountx-mybrk744-47qsd",
+        "name": "ParamountX",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "rasplin-mybrk744-fqe9k",
+        "name": "Rasplin",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "rejoicin-mybrk744-n7n6r",
+        "name": "Rejoicin",
+        "aliases": [
+          "rejoice"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "salvationism-mybrk744-fta87",
+        "name": "Salvationism",
+        "aliases": [],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "shelldon-mybrk744-9f7lj",
+        "name": "Shelldon",
+        "aliases": [
+          "shelldon"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "snowlicker-mybrk744-y3gal",
+        "name": "SnowLicker_",
+        "aliases": [
+          "snow licker"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "teamkalal-mybrk744-7h2w7",
+        "name": "TeamKalal",
+        "aliases": [
+          "kalal",
+          "caleb"
+        ],
+        "rarity": "Diamond",
+        "points": 85
+      },
+      {
+        "id": "the-oroboros-mybrk744-ccxbs",
+        "name": "The_Oroboros",
+        "aliases": [
+          "oroboros"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "theg0dofwar-mybrk744-n8od0",
+        "name": "TheG0DofWar",
+        "aliases": [
+          "god of war",
+          "the god of war",
+          "thegodofwar"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "torrinthetitan-mybrk744-3p5ev",
+        "name": "TorrinTheTitan",
+        "aliases": [
+          "triple t",
+          "torrin",
+          "torrin the titan"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "truoriginal-mybrk744-c5qp5",
+        "name": "TruOriginal",
+        "aliases": [
+          "tru"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "venthatguy-mybrk744-p2k0p",
+        "name": "__Venthatguy",
+        "aliases": [
+          "vent",
+          "vent that guy"
+        ],
+        "rarity": "Iron",
+        "points": 30
+      },
+      {
+        "id": "zoe444-mybrk744-ueffw",
+        "name": "Zoe444",
+        "aliases": [
+          "zoe"
+        ],
+        "rarity": "Gold",
+        "points": 60
+      },
+      {
+        "id": "infamousjj-mybrk744-dcsaz",
+        "name": "InfamousJJ",
+        "aliases": [
+          "infamous"
+        ],
+        "rarity": "Unstable",
+        "points": 100
+      }
+    ]
+  }
+]

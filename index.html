@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#160113">
+  <meta name="description" content="Unstellion">
+  <title>UNSTELLION</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="./src/css/main.css">
+  <link rel="stylesheet" href="./src/css/game.css">
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient ambient-a" aria-hidden="true"></div>
+  <div class="ambient ambient-b" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" id="brand-home" href="#home" aria-label="Unstable SMP home">
+      <img class="brand-logo" src="./src/assets/unstable-smp-logo.png" alt="">
+    </a>
+  </header>
+
+  <main>
+    <section id="home-view" class="view active home-view">
+      <video id="home-video" class="home-video" autoplay loop playsinline preload="auto" aria-hidden="true">
+        <source src="./src/assets/videoplayback.mp4" type="video/mp4">
+      </video>
+      <div class="home-video-overlay" aria-hidden="true"></div>
+      <div class="home-content">
+        <div class="home-overline">
+          <span></span>
+        </div>
+        <div class="logo-lockup">
+          <img class="main-logo" src="./src/assets/unstable-smp-logo.png" alt="Unstable SMP">
+        </div>
+        <p class="home-tagline">THE LARGEST MINECRAFT HARDCORE SERVER</p>
+        <p class="home-description">Seven rounds. Twenty-five seconds each. How much of the Unstable Universe do you really know?</p>
+        <button id="start-daily" class="primary-btn start-dive">
+          START DAILY DIVE <span>↘</span>
+        </button>
+        <div class="home-secondary">
+          <button class="text-btn" data-view="records">History</button>
+          <span>·</span>
+          <button id="video-sound-toggle" class="text-btn video-sound-toggle" type="button" aria-pressed="true" aria-label="Turn background video sound off">Toggle Sound</button>
+        </div>
+        <div class="home-status" id="daily-availability">READY WHEN YOU ARE</div>
+      </div>
+      <footer>
+        UNOFFICIAL FAN-MADE PROJECT · NOT AFFILIATED WITH THE CREATORS, MOJANG OR KRILLION.
+      </footer>
+    </section>
+
+    <section id="game-view" class="view game-view">
+      <div class="game-top">
+        <button id="quit-game" class="back-btn">← LEAVE DIVE</button>
+        <div class="game-progress">
+          <span id="question-count">QUESTION 01 / 07</span>
+          <div class="progress-track"><span id="progress-fill"></span></div>
+        </div>
+        <div class="timer-wrap" id="timer-wrap">
+          <span class="timer-label">TIME</span>
+          <strong id="timer">25</strong>
+          <span class="timer-unit">SEC</span>
+        </div>
+      </div>
+      <div class="game-stage-line">
+        <span id="live-score">0</span>
+        <span>POINTS</span>
+      </div>
+      <section class="question-card">
+        <div class="question-meta">
+          <span id="category-label">FACTIONS</span>
+        </div>
+        <div id="question-text" class="question-text">Name a faction.</div>
+        <p id="question-hint" class="question-hint">One answer. Make it count.</p>
+        <form id="answer-form" autocomplete="off">
+          <div class="answer-input-wrap">
+            <span class="input-caret">›</span>
+            <input
+              id="answer-input"
+              type="text"
+              placeholder="YOUR ANSWER..."
+              spellcheck="false"
+              autocomplete="off"
+              aria-label="Your answer"
+            >
+            <button id="answer-submit" type="submit" aria-label="Submit answer">↗</button>
+          </div>
+        </form>
+        <div id="feedback" class="feedback" aria-live="polite"></div>
+        <div class="question-foot">
+          <span>ONE ANSWER PER QUESTION</span>
+          <span>NO HINTS · TRUST YOUR KNOWLEDGE</span>
+        </div>
+      </section>
+      <div id="dive-reveal" class="dive-reveal" aria-hidden="true">
+        <div class="dive-reveal-inner">
+          <div id="dive-kicker" class="dive-kicker">ANSWER ACCEPTED</div>
+          <div class="dive-armor-frame">
+            <img
+              id="dive-armor"
+              class="dive-armor"
+              src="./src/assets/armor-untrimmed.png"
+              alt="Untrimmed netherite chestplate"
+            >
+          </div>
+          <div id="dive-rarity" class="dive-rarity">UNTRIMMED</div>
+          <div id="dive-rarity-subtitle" class="dive-rarity-subtitle">Everyone knows this one.</div>
+          <div id="dive-answer-name" class="dive-answer-name">LAW</div>
+          <div id="dive-points" class="dive-points">+10</div>
+          <div class="dive-caption">RARITY REVEALED</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="results-view" class="view results-view">
+      <div class="results-head">
+        <div class="eyebrow">RUN COMPLETE</div>
+        <h1>DIVE <em>COMPLETE.</em></h1>
+        <p id="result-subtitle">Your results are ready.</p>
+      </div>
+      <div class="result-summary">
+        <div class="result-score">
+          <span>SCORE</span>
+          <strong id="final-score">0</strong>
+          <small>POINTS</small>
+        </div>
+        <div class="result-correct">
+          <span>ANSWERS</span>
+          <strong id="final-correct">0 / 7</strong>
+          <small>ACCEPTED</small>
+        </div>
+      </div>
+      <div id="answer-log" class="answer-log" aria-label="Round answers"></div>
+      <div class="results-actions">
+        <p id="daily-complete-note">DAILY DIVE COMPLETE · YOUR RECORD HAS BEEN SAVED.</p>
+        <button id="home-from-results" class="text-btn">Home</button>
+      </div>
+    </section>
+
+    <section id="records-view" class="view simple-view">
+      <div class="eyebrow">YOUR LOCAL ARCHIVE</div>
+      <h1 class="page-title">DIVE <em>RECORDS.</em></h1>
+      <div class="record-grid">
+        <article class="panel">
+          <span>BEST SCORE</span>
+          <strong id="record-best">0</strong>
+        </article>
+        <article class="panel">
+          <span>DIVES COMPLETED</span>
+          <strong id="record-dives">0</strong>
+        </article>
+      </div>
+      <div class="panel archive-note">
+        <h3>YOUR PROGRESS STAYS HERE.</h3>
+        <p>Records are stored locally in this browser.</p>
+        <span class="last-record">LAST COMPLETED DIVE: <b id="record-last">NO COMPLETED DIVES</b></span>
+        <button id="reset-records" class="text-btn">RESET LOCAL RECORDS</button>
+      </div>
+    </section>
+  </main>
+  <audio id="dive-upgrade-sound" preload="auto" src="./src/assets/anvil-upgrade.mp3"></audio>
+  <script type="module" src="./src/js/main.js?source-bank-first"></script>
+</body>
+</html>
