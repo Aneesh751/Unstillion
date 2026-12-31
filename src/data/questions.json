@@ -2087,7 +2087,7 @@
       {
         "id": "esc-myaliweo-30pun",
         "name": "Esc",
-        "aliases": [],
+        "aliases": ["escape"],
         "rarity": "Gold",
         "points": 60
       }
