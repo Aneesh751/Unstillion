@@ -1,4 +1,4 @@
-export const answerCheckerEndpoint = 'https://unstillion-answer-checker.unstillion.workers.dev';
+export const answerCheckerEndpoint = 'https://unstillion-answer-checker.unstillion.workers.dev/api/check-answer';
 export const answerCheckerEnabled = Boolean(answerCheckerEndpoint);
 
 export async function checkUnmatchedAnswer(questionId, answerText, { signal } = {}) {
