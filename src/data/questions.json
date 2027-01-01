@@ -13,8 +13,15 @@
           "Arachnid empire",
           "The Cave Kingdom",
           "cave",
-          "Cave",
-          "arachnid kingdom"
+          "arachnid kingdom",
+          "cave civ",
+          "caves",
+          "arachnids",
+          "cave empire",
+          "cave kingdoms",
+          "arachnid empires",
+          "arachnid kingdoms",
+          "the cave kingdoms"
         ],
         "rarity": "Iron",
         "points": 30
@@ -23,11 +30,7 @@
         "id": "law-my93ewyk-4038w",
         "name": "Law",
         "aliases": [
-          "law",
-          "the Law",
-          "The Law",
-          "THE LAW",
-          "LAW"
+          "the Law"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -39,7 +42,16 @@
           "jaden civilisation",
           "the pirates",
           "pirate civ",
-          "pirate civilisation"
+          "pirate civilisation",
+          "pirate civilization",
+          "pirate",
+          "the pirate",
+          "pirate faction",
+          "pirate kingdom",
+          "jaden's pirates",
+          "jaden civilisations",
+          "pirate civilisations",
+          "pirate civilizations"
         ],
         "rarity": "Iron",
         "points": 30
@@ -50,7 +62,14 @@
         "aliases": [
           "warriors",
           "the warrior civilisation",
-          "warrior civilisation"
+          "warrior civilisation",
+          "warrior civilization",
+          "warrior",
+          "the warrior",
+          "warrior kingdom",
+          "warrior civilisations",
+          "warrior civilizations",
+          "the warrior civilisations"
         ],
         "rarity": "Gold",
         "points": 60
@@ -59,9 +78,15 @@
         "id": "eggchan-empire-my93ewyk-26dpx",
         "name": "Eggchan Empire",
         "aliases": [
-          "eggchan empire",
           "the eggchan empire",
-          "the eggchan civilisation"
+          "the eggchan civilisation",
+          "eggchan civilization",
+          "eggchan civ",
+          "eggchan empires",
+          "eggchancivilisation",
+          "the eggchan empires",
+          "eggchan civilizations",
+          "the eggchan civilisations"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -70,8 +95,8 @@
         "id": "bat-my93ewyk-4p3bs",
         "name": "BAT",
         "aliases": [
-          "bat",
-          "leowook"
+          "leowook",
+          "leowooks"
         ],
         "rarity": "Gold",
         "points": 60
@@ -84,7 +109,17 @@
           "warden",
           "warden civ",
           "warden civilisation",
-          "sculk civilisation"
+          "warden civilization",
+          "sculk civilisation",
+          "sculk civilization",
+          "sculk civ",
+          "sculks",
+          "wardens",
+          "sculk kingdoms",
+          "sculk civilisations",
+          "sculk civilizations",
+          "warden civilisations",
+          "warden civilizations"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -95,7 +130,9 @@
         "aliases": [
           "tomb",
           "tomb raiders",
-          "tomb hunters"
+          "tombs",
+          "tomb hunter",
+          "tomb raider"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -106,7 +143,11 @@
         "aliases": [
           "mafia",
           "invis mafia",
-          "The Mafia"
+          "The Mafia",
+          "mafias",
+          "the mafias",
+          "invis mafias",
+          "the invis mafias"
         ],
         "rarity": "Copper",
         "points": 15
@@ -115,7 +156,8 @@
         "id": "verdaria-my93ewyk-9nnt1",
         "name": "Verdaria",
         "aliases": [
-          "verdaria"
+          "verdaria civ",
+          "verdarias"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -124,9 +166,15 @@
         "id": "bandits-my93ewyk-splr5",
         "name": "Bandits",
         "aliases": [
-          "bandits",
           "bandit civilisation",
-          "the bandit kingdom"
+          "the bandit kingdom",
+          "bandit civilization",
+          "bandit civ",
+          "bandit",
+          "banditkingdom",
+          "the bandit kingdoms",
+          "bandit civilisations",
+          "bandit civilizations"
         ],
         "rarity": "Gold",
         "points": 60
@@ -135,7 +183,11 @@
         "id": "end-trading-company-my93ewyk-p4a4f",
         "name": "End Trading Company",
         "aliases": [
-          "end traders"
+          "end traders",
+          "end trader",
+          "end trading",
+          "end trading co",
+          "end trading companys"
         ],
         "rarity": "Unstable",
         "points": 100
@@ -144,7 +196,10 @@
         "id": "capital-city-police-my93ewyk-ega0j",
         "name": "Capital City Police",
         "aliases": [
-          "capital city police"
+          "city police",
+          "capital police",
+          "capital city cops",
+          "capital city polices"
         ],
         "rarity": "Gold",
         "points": 60
@@ -153,7 +208,14 @@
         "id": "spawn-civilsation-my93ewyk-pzuec",
         "name": "Spawn Civilsation",
         "aliases": [
-          "spawn"
+          "spawn",
+          "spawn civilisation",
+          "spawn civilization",
+          "spawn civ",
+          "spawns",
+          "spawn civilsations",
+          "spawn civilisations",
+          "spawn civilizations"
         ],
         "rarity": "Iron",
         "points": 30
@@ -164,7 +226,14 @@
         "aliases": [
           "wemmbu",
           "wemmbu's kingdom",
-          "wemmbu civilisation"
+          "wemmbu civilisation",
+          "wemmbu civilization",
+          "wemmbu civ",
+          "wemmbus",
+          "wemmbu's kingdoms",
+          "wemmbu civilisations",
+          "wemmbu civilizations",
+          "wemmbu's civilisations"
         ],
         "rarity": "Gold",
         "points": 60
@@ -174,9 +243,16 @@
         "name": "The Mist",
         "aliases": [
           "Mist",
-          "mist",
-          "the mist",
-          "mist civilsation"
+          "mist civilsation",
+          "mist civilisation",
+          "mist civilization",
+          "mist civ",
+          "mists",
+          "the mists",
+          "mist kingdom",
+          "mist civilsations",
+          "mist civilisations",
+          "mist civilizations"
         ],
         "rarity": "Iron",
         "points": 30
@@ -185,9 +261,10 @@
         "id": "cindercrest-my93ewyl-byil9",
         "name": "Cindercrest",
         "aliases": [
-          "Cindercrest",
-          "cindercrest",
-          "saparata"
+          "saparata",
+          "cindercrest civ",
+          "saparatas",
+          "cindercrests"
         ],
         "rarity": "Copper",
         "points": 15
@@ -198,7 +275,11 @@
         "aliases": [
           "merchant",
           "merchant knights",
-          "merchant city"
+          "merchant city",
+          "merchants",
+          "merchant citys",
+          "merchant knight",
+          "merchant city knight"
         ],
         "rarity": "Gold",
         "points": 60
@@ -210,7 +291,17 @@
           "Clownpierce's Civilisation",
           "clownpierce",
           "nether",
-          "nether civilisation"
+          "nether civilisation",
+          "nether civilization",
+          "nethers",
+          "clownpierces",
+          "netherkingdom",
+          "clownpierce kingdom",
+          "the nether kingdoms",
+          "nether civilisations",
+          "nether civilizations",
+          "clownpierce's civilization",
+          "clownpierce's civilisations"
         ],
         "rarity": "Iron",
         "points": 30
@@ -220,9 +311,9 @@
         "name": "Wraiths",
         "aliases": [
           "wraith",
-          "wraiths",
           "the wraiths",
-          "the wraith"
+          "the wraith",
+          "wraith civ"
         ],
         "rarity": "Gold",
         "points": 60
@@ -232,7 +323,10 @@
         "name": "Tomb Guardians",
         "aliases": [
           "tomb guards",
-          "mafia guards"
+          "mafia guards",
+          "tomb guard",
+          "mafia guard",
+          "tomb guardian"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -243,7 +337,12 @@
         "aliases": [
           "turtle",
           "turtle civ",
-          "turtle kingdom"
+          "turtle kingdom",
+          "turtle civilization",
+          "turtles",
+          "turtle kingdoms",
+          "turtle civilisations",
+          "turtle civilizations"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -254,7 +353,10 @@
         "aliases": [
           "farlands",
           "farlands civ",
-          "farlands civilisation"
+          "farlands civilization",
+          "farland",
+          "farlands civilisations",
+          "farlands civilizations"
         ],
         "rarity": "Gold",
         "points": 60
@@ -266,7 +368,11 @@
           "monarchs",
           "monarch",
           "the monarch",
-          "the monarchs"
+          "the monarchs",
+          "monarch civ",
+          "monarch civilization",
+          "monarch civilisations",
+          "monarch civilizations"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -276,7 +382,11 @@
         "name": "Tree Civilisation",
         "aliases": [
           "tree civ",
-          "tree"
+          "tree",
+          "tree civilization",
+          "trees",
+          "tree civilisations",
+          "tree civilizations"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -286,7 +396,8 @@
         "name": "Guardian City",
         "aliases": [
           "guardians",
-          "guardian city"
+          "guardian",
+          "guardian citys"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -295,7 +406,8 @@
         "id": "windgrove-my95xeei-zjh3v",
         "name": "Windgrove",
         "aliases": [
-          "windgrove"
+          "windgrove civ",
+          "windgroves"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -307,7 +419,11 @@
           "underworld civ",
           "underworld",
           "soulkeeper",
-          "soulkeeper civilisation"
+          "soulkeeper civilisation",
+          "soulkeeper civilization",
+          "underworlds",
+          "soulkeeper civilisations",
+          "soulkeeper civilizations"
         ],
         "rarity": "Gold",
         "points": 60
@@ -317,7 +433,10 @@
         "name": "The Resistance",
         "aliases": [
           "resistance",
-          "the resistance"
+          "resistance civ",
+          "resistances",
+          "the resistances",
+          "resistance faction"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -329,7 +448,16 @@
           "princezam",
           "zam civ",
           "zam civilisation",
-          "princezam civilisation"
+          "princezam civilisation",
+          "zam civilization",
+          "princezam civilization",
+          "princezams",
+          "zam empires",
+          "prince zam empire",
+          "zam civilisations",
+          "zam civilizations",
+          "princezam civilisations",
+          "princezam civilizations"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -339,7 +467,11 @@
         "name": "Snowlicker Clan",
         "aliases": [
           "snowlicker",
-          "snow clan"
+          "snow clan",
+          "snowlicker civ",
+          "snow clans",
+          "snowlickers",
+          "snowlicker clans"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -347,7 +479,12 @@
       {
         "id": "sky-civilisation-my96rsbq-96o9r",
         "name": "Sky Civilisation",
-        "aliases": [],
+        "aliases": [
+          "sky civilization",
+          "sky civ",
+          "sky civilisations",
+          "sky civilizations"
+        ],
         "rarity": "Untrimmed",
         "points": 10
       },
@@ -358,8 +495,16 @@
           "wheat",
           "wheat civ",
           "wheat civilisation",
+          "wheat civilization",
           "bread kingdom",
-          "bread civilisation"
+          "bread civilisation",
+          "wheats",
+          "wheatkingdom",
+          "bread kingdoms",
+          "the wheat kingdoms",
+          "bread civilisations",
+          "wheat civilisations",
+          "wheat civilizations"
         ],
         "rarity": "Iron",
         "points": 30
@@ -371,7 +516,14 @@
           "square",
           "square civ",
           "the square civilisation",
-          "square civilisation"
+          "square civilization",
+          "square civilisation",
+          "squares",
+          "squarekingdom",
+          "the square kingdoms",
+          "square civilisations",
+          "square civilizations",
+          "the square civilisations"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -383,7 +535,17 @@
           "sleepy kingdom",
           "sleepy",
           "sleepy civ.",
-          "sleepy civlilisation"
+          "sleepy civlilisation",
+          "sleepy civilisation",
+          "sleepy civilization",
+          "sleepys",
+          "sleepy civ.s",
+          "sleepynation",
+          "sleepy kingdoms",
+          "the sleepy nations",
+          "sleepy civilisations",
+          "sleepy civilizations",
+          "sleepy civlilisations"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -397,7 +559,17 @@
           "parrots new civ",
           "parrot kingdom",
           "parrots new civilisation",
-          "parrots new kingdom"
+          "parrots new kingdom",
+          "advanced civilization",
+          "advanced civ",
+          "advanceds",
+          "parrot kingdoms",
+          "parrot's kingdom",
+          "parrots new kingdoms",
+          "advanced civilisations",
+          "advanced civilizations",
+          "parrot's new civilization",
+          "parrots new civilisations"
         ],
         "rarity": "Iron",
         "points": 30
@@ -405,7 +577,12 @@
       {
         "id": "luminaria-mybjufnh-9v90r",
         "name": "Luminaria",
-        "aliases": [],
+        "aliases": [
+          "luminaria civ",
+          "luminaria civilisation",
+          "luminarias",
+          "luminaria civilisations"
+        ],
         "rarity": "Gold",
         "points": 60
       },
@@ -415,7 +592,12 @@
         "aliases": [
           "worm civ",
           "worm kingdom",
-          "worm civilisation"
+          "worm civilisation",
+          "worm civilization",
+          "neverworms",
+          "worm kingdoms",
+          "worm civilisations",
+          "worm civilizations"
         ],
         "rarity": "Gold",
         "points": 60
@@ -427,7 +609,12 @@
           "ocean",
           "rangers",
           "sea rangers",
-          "ocean bandits"
+          "ocean bandits",
+          "oceans",
+          "ranger",
+          "sea ranger",
+          "ocean bandit",
+          "ocean ranger"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -439,7 +626,13 @@
           "frog",
           "frog civilisation",
           "frog kingdom",
-          "frog civ"
+          "frog civ",
+          "frog civilization",
+          "frogs",
+          "frog islands",
+          "frog kingdoms",
+          "frog civilisations",
+          "frog civilizations"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -449,7 +642,14 @@
         "name": "Horace's Civilisation",
         "aliases": [
           "horace civ",
-          "horace kingdom"
+          "horace kingdom",
+          "horace civilisation",
+          "horace civilization",
+          "horace kingdoms",
+          "horace civilisations",
+          "horace civilizations",
+          "horace's civilization",
+          "horace's civilisations"
         ],
         "rarity": "Gold",
         "points": 60
@@ -458,7 +658,8 @@
         "id": "district-13-mybjufnh-3b5ex",
         "name": "District 13",
         "aliases": [
-          "13"
+          "13",
+          "district thirteen"
         ],
         "rarity": "Gold",
         "points": 60
@@ -468,7 +669,13 @@
         "name": "Canary Civilisation",
         "aliases": [
           "canary",
-          "bird"
+          "bird",
+          "canary civilization",
+          "canary civ",
+          "birds",
+          "canarys",
+          "canary civilisations",
+          "canary civilizations"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -488,7 +695,24 @@
           "protection enchant glitch",
           "protection combination",
           "glitched armour sets",
-          "all protection type armour"
+          "all protection type armour",
+          "protection stacking glitch",
+          "protection enchantment glitch",
+          "protection armor glitch",
+          "protection armour glitch",
+          "prot glitch",
+          "glitched armour set",
+          "protection stacking",
+          "prot stacking glitch",
+          "protection combinations",
+          "protection armor glitchs",
+          "protection armour glitchs",
+          "protection enchant glitchs",
+          "all protection type armours",
+          "protection stacking glitchs",
+          "protection combination glitch",
+          "protection enchantment glitchs",
+          "protection enchantment combination glitchs"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -499,7 +723,17 @@
         "aliases": [
           "anvil shulker dupe",
           "full inventory shulker dupe",
-          "shulker duplication"
+          "shulker duplication",
+          "anvil shulker duplication glitch",
+          "full inventory shulker duplication glitch",
+          "shulker dupe",
+          "anvil shulker dupes",
+          "shulker duplications",
+          "anvil shulker duplication",
+          "full inventory shulker dupes",
+          "anvil shulker duplication glitchs",
+          "anvil + full inventory shulker dupes",
+          "full inventory shulker duplication glitchs"
         ],
         "rarity": "Copper",
         "points": 15
@@ -508,7 +742,13 @@
         "id": "exp-portal-slicing",
         "name": "Portal Slicing",
         "aliases": [
-          "portal slice"
+          "portal slice",
+          "portal slicing glitch",
+          "portal slicing exploit",
+          "portal slices",
+          "portal slicings",
+          "portal slicing glitchs",
+          "portal slicing exploits"
         ],
         "rarity": "Copper",
         "points": 15
@@ -517,7 +757,13 @@
         "id": "exp-totem-stacking",
         "name": "Totem Stacking",
         "aliases": [
-          "totem stack glitch"
+          "totem stack glitch",
+          "totem stacking glitch",
+          "stacked totems",
+          "stacked totem",
+          "totem stackings",
+          "totem stack glitchs",
+          "totem stacking glitchs"
         ],
         "rarity": "Copper",
         "points": 15
@@ -526,7 +772,13 @@
         "id": "exp-tipped-arrow-renaming",
         "name": "Tipped Arrow Renaming Glitch",
         "aliases": [
-          "tipped arrow rename glitch"
+          "tipped arrow rename glitch",
+          "tipped arrow renaming exploit",
+          "renaming tipped arrows",
+          "renaming tipped arrow",
+          "tipped arrow rename glitchs",
+          "tipped arrow renaming glitchs",
+          "tipped arrow renaming exploits"
         ],
         "rarity": "Iron",
         "points": 30
@@ -535,7 +787,13 @@
         "id": "exp-multishot-crossbow",
         "name": "Multishot Crossbow Storage",
         "aliases": [
-          "multishot piercing crossbow"
+          "multishot piercing crossbow",
+          "multishot crossbow storage glitch",
+          "crossbow storage glitch",
+          "crossbow storage glitchs",
+          "multishot crossbow storages",
+          "multishot piercing crossbows",
+          "multishot crossbow storage glitchs"
         ],
         "rarity": "Iron",
         "points": 30
@@ -545,7 +803,14 @@
         "name": "Brewing Stand 2 Million Bottle Attempt",
         "aliases": [
           "2 million bottle attempt",
-          "brewing stand bottle exploit"
+          "brewing stand bottle exploit",
+          "brewing stand 2 million bottle glitch",
+          "2 million bottle glitch",
+          "2 million bottle glitchs",
+          "2 million bottle attempts",
+          "brewing stand bottle exploits",
+          "brewing stand 2 million bottle glitchs",
+          "brewing stand 2 million bottle attempts"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -554,7 +819,13 @@
         "id": "exp-piston-duplication",
         "name": "Piston-Based Duplication Attempt",
         "aliases": [
-          "piston duplication"
+          "piston duplication",
+          "piston dupe",
+          "piston duplication glitch",
+          "piston dupes",
+          "piston duplications",
+          "piston duplication glitchs",
+          "piston-based duplication attempts"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -563,7 +834,13 @@
         "id": "exp-weaponless-mobs",
         "name": "Weaponless Mobs",
         "aliases": [
-          "weaponless mob glitch"
+          "weaponless mob glitch",
+          "weaponless mobs glitch",
+          "mobs without weapons",
+          "weaponless mob",
+          "mobs without weapon",
+          "weaponless mob glitchs",
+          "weaponless mobs glitchs"
         ],
         "rarity": "Iron",
         "points": 30
@@ -572,7 +849,13 @@
         "id": "exp-mob-duplication",
         "name": "Mob Duplication Attempt (End)",
         "aliases": [
-          "end mob duplication"
+          "end mob duplication",
+          "end mob dupe",
+          "end mob duplication glitch",
+          "end mob dupes",
+          "end mob duplications",
+          "end mob duplication glitchs",
+          "mob duplication attempt (end)s"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -581,7 +864,10 @@
         "id": "exp-block-data-loss",
         "name": "Block Data Loss Glitch",
         "aliases": [
-          "block entity data loss"
+          "block entity data loss",
+          "block entity data loss glitch",
+          "block data loss glitchs",
+          "block entity data loss glitchs"
         ],
         "rarity": "Gold",
         "points": 60
@@ -590,7 +876,12 @@
         "id": "exp-world-tearing",
         "name": "World Tearing",
         "aliases": [
-          "world tear"
+          "world tear",
+          "world tear glitch",
+          "world tears",
+          "world tearings",
+          "world tear glitchs",
+          "world tearing glitch"
         ],
         "rarity": "Unstable",
         "points": 100
@@ -599,7 +890,12 @@
         "id": "exp-arrow-tracking",
         "name": "Arrow Entity Tracking",
         "aliases": [
-          "arrow tracking"
+          "arrow tracking",
+          "arrow entity tracking glitch",
+          "arrow trackings",
+          "arrow tracking glitch",
+          "arrow entity trackings",
+          "arrow entity tracking glitchs"
         ],
         "rarity": "Copper",
         "points": 15
@@ -609,7 +905,14 @@
         "name": "Totem of Undying Stasis Chamber",
         "aliases": [
           "totem stasis chamber",
-          "totem stasis"
+          "totem stasis",
+          "totem of undying stasis",
+          "totem stasis glitch",
+          "totem stasi",
+          "totem stasis glitchs",
+          "totem stasis chambers",
+          "totem of undying stasi",
+          "totem of undying stasis chambers"
         ],
         "rarity": "Gold",
         "points": 60
@@ -619,7 +922,14 @@
         "name": "Invisibility Glitch (NBT Overload)",
         "aliases": [
           "nbt invisibility glitch",
-          "invisibility nbt overload"
+          "invisibility nbt overload",
+          "nbt overload invisibility",
+          "invisibility nbt glitch",
+          "invisibility nbt glitchs",
+          "nbt invisibility glitchs",
+          "invisibility nbt overloads",
+          "nbt overload invisibilitys",
+          "invisibility glitch (nbt overload)s"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -628,7 +938,13 @@
         "id": "exp-hidden-observer",
         "name": "Hidden Observer Technique",
         "aliases": [
-          "hidden observer"
+          "hidden observer",
+          "hidden observer glitch",
+          "hidden observer exploit",
+          "hidden observers",
+          "hidden observer glitchs",
+          "hidden observer exploits",
+          "hidden observer techniques"
         ],
         "rarity": "Gold",
         "points": 60
@@ -637,7 +953,11 @@
         "id": "exp-wireless-redstone",
         "name": "Wireless Redstone",
         "aliases": [
-          "wireless redstone glitch"
+          "wireless redstone glitch",
+          "wireless redstone exploit",
+          "wireless redstones",
+          "wireless redstone glitchs",
+          "wireless redstone exploits"
         ],
         "rarity": "Iron",
         "points": 30
@@ -654,7 +974,9 @@
         "id": "cb-spoke",
         "name": "SpokeIsHere",
         "aliases": [
-          "spoke"
+          "spoke",
+          "spokes",
+          "spoke is heres"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -671,7 +993,10 @@
       {
         "id": "cb-wemmbu",
         "name": "Wemmbu",
-        "aliases": [],
+        "aliases": [
+          "wembu",
+          "wemmbus"
+        ],
         "rarity": "Untrimmed",
         "points": 10
       },
@@ -679,7 +1004,10 @@
         "id": "cb-squiddo",
         "name": "Squiddo",
         "aliases": [
-          "the real squiddo"
+          "the real squiddo",
+          "squiddos",
+          "realsquiddo",
+          "the real squiddos"
         ],
         "rarity": "Copper",
         "points": 15
@@ -688,7 +1016,9 @@
         "id": "cb-parrot",
         "name": "ParrotX2",
         "aliases": [
-          "parrot"
+          "parrot",
+          "parrots",
+          "parrotx"
         ],
         "rarity": "Copper",
         "points": 15
@@ -696,21 +1026,29 @@
       {
         "id": "cb-wifies",
         "name": "Wifies",
-        "aliases": [],
+        "aliases": [
+          "wifie",
+          "twifies"
+        ],
         "rarity": "Copper",
         "points": 15
       },
       {
         "id": "cb-derapchu",
         "name": "Derapchu",
-        "aliases": [],
+        "aliases": [
+          "derapchus"
+        ],
         "rarity": "Iron",
         "points": 30
       },
       {
         "id": "cb-fantst",
         "name": "Fantst",
-        "aliases": [],
+        "aliases": [
+          "fant",
+          "fantsts"
+        ],
         "rarity": "Iron",
         "points": 30
       },
@@ -718,7 +1056,8 @@
         "id": "cb-jumperwho",
         "name": "JumperWho",
         "aliases": [
-          "jumper"
+          "jumper",
+          "jumpers"
         ],
         "rarity": "Iron",
         "points": 30
@@ -727,7 +1066,10 @@
         "id": "cb-rekrap",
         "name": "Rekrap2",
         "aliases": [
-          "rekrap"
+          "rekrap",
+          "rekraps",
+          "rekrap2s",
+          "rekrap two"
         ],
         "rarity": "Iron",
         "points": 30
@@ -736,7 +1078,7 @@
         "id": "cb-kenadian",
         "name": "Kenadian",
         "aliases": [
-          "_kenadian_"
+          "kenadians"
         ],
         "rarity": "Iron",
         "points": 30
@@ -745,7 +1087,9 @@
         "id": "cb-flame",
         "name": "FlameFrags",
         "aliases": [
-          "flame"
+          "flame",
+          "flames",
+          "flamefrag"
         ],
         "rarity": "Copper",
         "points": 15
@@ -753,7 +1097,9 @@
       {
         "id": "cb-spongs",
         "name": "Spongs",
-        "aliases": [],
+        "aliases": [
+          "spong"
+        ],
         "rarity": "Gold",
         "points": 60
       },
@@ -761,7 +1107,8 @@
         "id": "cb-jaden",
         "name": "Jaden_MAN",
         "aliases": [
-          "jaden"
+          "jaden",
+          "jadens"
         ],
         "rarity": "Iron",
         "points": 30
@@ -769,7 +1116,9 @@
       {
         "id": "cb-pangi",
         "name": "Pangi",
-        "aliases": [],
+        "aliases": [
+          "pangis"
+        ],
         "rarity": "Gold",
         "points": 60
       },
@@ -777,7 +1126,9 @@
         "id": "cb-clown",
         "name": "ClownPierce",
         "aliases": [
-          "clown"
+          "clown",
+          "clowns",
+          "clown pierces"
         ],
         "rarity": "Copper",
         "points": 15
@@ -785,21 +1136,29 @@
       {
         "id": "cb-boosfer",
         "name": "Boosfer",
-        "aliases": [],
+        "aliases": [
+          "boosfers"
+        ],
         "rarity": "Gold",
         "points": 60
       },
       {
         "id": "cb-cristalit",
         "name": "Cristalit",
-        "aliases": [],
+        "aliases": [
+          "cristalits"
+        ],
         "rarity": "Diamond",
         "points": 85
       },
       {
         "id": "cb-mapicc",
         "name": "Mapicc",
-        "aliases": [],
+        "aliases": [
+          "mapic",
+          "mappic",
+          "mapiccs"
+        ],
         "rarity": "Gold",
         "points": 60
       },
@@ -807,7 +1166,8 @@
         "id": "cb-eggchan",
         "name": "Eggchan",
         "aliases": [
-          "egg"
+          "egg",
+          "eggchans"
         ],
         "rarity": "Gold",
         "points": 60
@@ -816,7 +1176,8 @@
         "id": "cb-horace",
         "name": "Horace_Altman",
         "aliases": [
-          "horace altman"
+          "horace",
+          "horace altmans"
         ],
         "rarity": "Unstable",
         "points": 100
@@ -832,14 +1193,19 @@
       {
         "id": "ts-ferremc",
         "name": "FerreMC",
-        "aliases": [],
+        "aliases": [
+          "ferre"
+        ],
         "rarity": "Gold",
         "points": 60
       },
       {
         "id": "ts-wemmbu",
         "name": "Wemmbu",
-        "aliases": [],
+        "aliases": [
+          "wembu",
+          "wemmbus"
+        ],
         "rarity": "Untrimmed",
         "points": 10
       },
@@ -856,7 +1222,8 @@
         "id": "ts-eggchan",
         "name": "Eggchan",
         "aliases": [
-          "egg"
+          "egg",
+          "eggchans"
         ],
         "rarity": "Iron",
         "points": 30
@@ -864,7 +1231,9 @@
       {
         "id": "ts-pangi",
         "name": "Pangi",
-        "aliases": [],
+        "aliases": [
+          "pangis"
+        ],
         "rarity": "Gold",
         "points": 60
       },
@@ -872,8 +1241,9 @@
         "id": "ts-ajthebold",
         "name": "AJTHEBOLD",
         "aliases": [
-          "aj the bold",
-          "aj"
+          "aj",
+          "aj bold",
+          "ajthebolds"
         ],
         "rarity": "Unstable",
         "points": 100
@@ -881,7 +1251,10 @@
       {
         "id": "ts-wifies",
         "name": "Wifies",
-        "aliases": [],
+        "aliases": [
+          "wifie",
+          "twifies"
+        ],
         "rarity": "Copper",
         "points": 15
       },
@@ -889,7 +1262,9 @@
         "id": "ts-parrot",
         "name": "ParrotX2",
         "aliases": [
-          "parrot"
+          "parrot",
+          "parrots",
+          "parrotx"
         ],
         "rarity": "Copper",
         "points": 15
@@ -898,7 +1273,8 @@
         "id": "ts-jamato",
         "name": "JamatoP",
         "aliases": [
-          "jamato"
+          "jamato",
+          "jamatos"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -907,7 +1283,9 @@
         "id": "ts-spoke",
         "name": "SpokeIsHere",
         "aliases": [
-          "spoke"
+          "spoke",
+          "spokes",
+          "spoke is heres"
         ],
         "rarity": "Iron",
         "points": 30
@@ -916,8 +1294,9 @@
         "id": "wyll-myalligf-2zevm",
         "name": "Wyll_",
         "aliases": [
-          "wyll",
-          "will"
+          "will",
+          "wills",
+          "wylls"
         ],
         "rarity": "Gold",
         "points": 60
@@ -926,7 +1305,9 @@
         "id": "pestopasta-myalligf-wsdbo",
         "name": "PestoPasta",
         "aliases": [
-          "pesto"
+          "pesto",
+          "pestos",
+          "pesto pastas"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -936,7 +1317,10 @@
         "name": "TheobaldTheBird",
         "aliases": [
           "theo",
-          "theobald"
+          "theobald",
+          "theos",
+          "theobalds",
+          "theobald the birds"
         ],
         "rarity": "Gold",
         "points": 60
@@ -952,7 +1336,10 @@
       {
         "id": "pr-wemmbu",
         "name": "Wemmbu",
-        "aliases": [],
+        "aliases": [
+          "wembu",
+          "wemmbus"
+        ],
         "rarity": "Untrimmed",
         "points": 10
       },
@@ -960,7 +1347,9 @@
         "id": "pr-flame",
         "name": "FlameFrags",
         "aliases": [
-          "flame"
+          "flame",
+          "flames",
+          "flamefrag"
         ],
         "rarity": "Copper",
         "points": 15
@@ -969,7 +1358,8 @@
         "id": "pr-lettuce",
         "name": "LettuceK",
         "aliases": [
-          "lettuce"
+          "lettuce",
+          "lettuces"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -978,8 +1368,8 @@
         "id": "pr-deputy-ace",
         "name": "Deputy_Ace",
         "aliases": [
-          "deputy ace",
-          "ace"
+          "ace",
+          "deputy"
         ],
         "rarity": "Iron",
         "points": 30
@@ -996,21 +1386,29 @@
       {
         "id": "pr-baablu",
         "name": "Baablu",
-        "aliases": [],
+        "aliases": [
+          "baablus"
+        ],
         "rarity": "Gold",
         "points": 60
       },
       {
         "id": "pr-fantst",
         "name": "Fantst",
-        "aliases": [],
+        "aliases": [
+          "fant",
+          "fantsts"
+        ],
         "rarity": "Gold",
         "points": 60
       },
       {
         "id": "pr-lopezz",
         "name": "Lopezz",
-        "aliases": [],
+        "aliases": [
+          "lopezzs",
+          "loppezz"
+        ],
         "rarity": "Iron",
         "points": 30
       },
@@ -1019,7 +1417,10 @@
         "name": "Th3Blurpinstein",
         "aliases": [
           "blurp",
-          "blurpenstein"
+          "blurpenstein",
+          "blurps",
+          "blurpensteins",
+          "th3 blurpinsteins"
         ],
         "rarity": "Unstable",
         "points": 100
@@ -1028,7 +1429,10 @@
         "id": "pr-french-remy",
         "name": "French_Remy23",
         "aliases": [
-          "french remy"
+          "french remy",
+          "remy",
+          "french remys",
+          "french remy23s"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -1037,7 +1441,9 @@
         "id": "pr-spoke",
         "name": "SpokeIsHere",
         "aliases": [
-          "spoke"
+          "spoke",
+          "spokes",
+          "spoke is heres"
         ],
         "rarity": "Copper",
         "points": 15
@@ -1046,7 +1452,9 @@
         "id": "pr-icypuffs",
         "name": "IcyPuffs0841",
         "aliases": [
-          "icypuffs"
+          "icypuffs",
+          "icypuff",
+          "icy puffs0841s"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -1055,7 +1463,7 @@
         "id": "pr-slimebob",
         "name": "SlimebobGottem_",
         "aliases": [
-          "slimebob gottem"
+          "slimebob gottems"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -1065,7 +1473,11 @@
         "name": "BeetExplorer7",
         "aliases": [
           "mr beets",
-          "beet explorer"
+          "beet explorer",
+          "beet",
+          "mr beet",
+          "beet explorers",
+          "beet explorer7s"
         ],
         "rarity": "Gold",
         "points": 60
@@ -1075,7 +1487,7 @@
         "name": "SargeLaw_",
         "aliases": [
           "sarge",
-          "sarge law"
+          "sarges"
         ],
         "rarity": "Iron",
         "points": 30
@@ -1085,8 +1497,8 @@
         "name": "SargeRaxby",
         "aliases": [
           "raxby",
-          "sargeraxby",
-          "sarge raxby"
+          "raxbys",
+          "sargeraxbys"
         ],
         "rarity": "Gold",
         "points": 60
@@ -1112,7 +1524,13 @@
         "id": "se-netherite-armour",
         "name": "Netherite Armour",
         "aliases": [
-          "netherite armor"
+          "netherite armor",
+          "netherite boots",
+          "netherite armors",
+          "netherite helmet",
+          "netherite armours",
+          "netherite leggings",
+          "netherite chestplate"
         ],
         "rarity": "Copper",
         "points": 15
@@ -1120,7 +1538,15 @@
       {
         "id": "se-netherite-tools",
         "name": "Netherite Tools",
-        "aliases": [],
+        "aliases": [
+          "netherite tool",
+          "netherite pickaxe",
+          "netherite shovel",
+          "netherite axe",
+          "netherite hoe",
+          "netherite shovels",
+          "netherite pickaxes"
+        ],
         "rarity": "Copper",
         "points": 15
       },
@@ -1174,7 +1600,12 @@
         "name": "Experience Bottles",
         "aliases": [
           "xp bottles",
-          "experience bottle"
+          "experience bottle",
+          "bottle o enchanting",
+          "bottles o enchanting",
+          "xp bottle",
+          "bottle o enchantings",
+          "bottles o enchantings"
         ],
         "rarity": "Iron",
         "points": 30
@@ -1184,7 +1615,9 @@
         "name": "Golden Apples",
         "aliases": [
           "golden apple",
-          "gapples"
+          "gapples",
+          "gapple",
+          "gold apple"
         ],
         "rarity": "Iron",
         "points": 30
@@ -1202,7 +1635,9 @@
         "id": "se-water-breathing",
         "name": "Water Breathing Potions",
         "aliases": [
-          "water breathing potion"
+          "water breathing potion",
+          "water breathing",
+          "potion of water breathing"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -1218,7 +1653,9 @@
       {
         "id": "bat-nufuli",
         "name": "Nufuli",
-        "aliases": [],
+        "aliases": [
+          "nufulis"
+        ],
         "rarity": "Untrimmed",
         "points": 10
       },
@@ -1227,7 +1664,9 @@
         "name": "Leow0ok",
         "aliases": [
           "leo",
-          "leowook"
+          "leowook",
+          "leow0oks",
+          "leowooks"
         ],
         "rarity": "Copper",
         "points": 15
@@ -1236,7 +1675,9 @@
         "id": "bat-parrot",
         "name": "ParrotX2",
         "aliases": [
-          "parrot"
+          "parrot",
+          "parrots",
+          "parrotx"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -1244,9 +1685,7 @@
       {
         "id": "bat-itzrealme",
         "name": "ItzRealMe",
-        "aliases": [
-          "itz real me"
-        ],
+        "aliases": [],
         "rarity": "Gold",
         "points": 60
       },
@@ -1255,7 +1694,11 @@
         "name": "MrCube6",
         "aliases": [
           "mr cube",
-          "cube"
+          "cube",
+          "cubes",
+          "mr cubes",
+          "mr cube6s",
+          "mr cube six"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -1264,7 +1707,8 @@
         "id": "bat-jumper",
         "name": "JumperWho",
         "aliases": [
-          "jumper"
+          "jumper",
+          "jumpers"
         ],
         "rarity": "Iron",
         "points": 30
@@ -1273,7 +1717,9 @@
         "id": "bat-flame",
         "name": "FlameFrags",
         "aliases": [
-          "flame"
+          "flame",
+          "flames",
+          "flamefrag"
         ],
         "rarity": "Copper",
         "points": 15
@@ -1282,7 +1728,8 @@
         "id": "bat-tru",
         "name": "TruOriginal",
         "aliases": [
-          "tru original"
+          "tru",
+          "tru originals"
         ],
         "rarity": "Gold",
         "points": 60
@@ -1290,14 +1737,18 @@
       {
         "id": "bat-derapchu",
         "name": "Derapchu",
-        "aliases": [],
+        "aliases": [
+          "derapchus"
+        ],
         "rarity": "Iron",
         "points": 30
       },
       {
         "id": "bat-r4trick",
         "name": "R4trick",
-        "aliases": [],
+        "aliases": [
+          "r4tricks"
+        ],
         "rarity": "Diamond",
         "points": 85
       },
@@ -1312,7 +1763,9 @@
         "id": "bat-director",
         "name": "The Director",
         "aliases": [
-          "director"
+          "director",
+          "directors",
+          "the directors"
         ],
         "rarity": "Gold",
         "points": 60
@@ -1321,7 +1774,9 @@
         "id": "spokeishere-mybq3zek-w503h",
         "name": "SpokeIsHere",
         "aliases": [
-          "spoke"
+          "spoke",
+          "spokes",
+          "spoke is heres"
         ],
         "rarity": "Iron",
         "points": 30
@@ -1338,7 +1793,9 @@
         "id": "cw-parrot",
         "name": "ParrotX2",
         "aliases": [
-          "parrot"
+          "parrot",
+          "parrots",
+          "parrotx"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -1346,7 +1803,10 @@
       {
         "id": "cw-wemmbu",
         "name": "Wemmbu",
-        "aliases": [],
+        "aliases": [
+          "wembu",
+          "wemmbus"
+        ],
         "rarity": "Untrimmed",
         "points": 10
       },
@@ -1354,7 +1814,9 @@
         "id": "cw-flame",
         "name": "FlameFrags",
         "aliases": [
-          "flame"
+          "flame",
+          "flames",
+          "flamefrag"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -1362,7 +1824,9 @@
       {
         "id": "cw-saparata",
         "name": "Saparata",
-        "aliases": [],
+        "aliases": [
+          "saparatas"
+        ],
         "rarity": "Copper",
         "points": 15
       },
@@ -1370,7 +1834,9 @@
         "id": "cw-arachnid",
         "name": "Arachn1d",
         "aliases": [
-          "arachnid"
+          "arachnid",
+          "arachn1ds",
+          "arachnids"
         ],
         "rarity": "Copper",
         "points": 15
@@ -1379,7 +1845,8 @@
         "id": "cw-eggchan",
         "name": "Eggchan",
         "aliases": [
-          "egg"
+          "egg",
+          "eggchans"
         ],
         "rarity": "Copper",
         "points": 15
@@ -1387,21 +1854,27 @@
       {
         "id": "cw-lomedy",
         "name": "Lomedy",
-        "aliases": [],
+        "aliases": [
+          "lomedys"
+        ],
         "rarity": "Copper",
         "points": 15
       },
       {
         "id": "cw-spongs",
         "name": "Spongs",
-        "aliases": [],
+        "aliases": [
+          "spong"
+        ],
         "rarity": "Copper",
         "points": 15
       },
       {
         "id": "cw-yungyx",
         "name": "Yungyx",
-        "aliases": [],
+        "aliases": [
+          "yungyxs"
+        ],
         "rarity": "Iron",
         "points": 30
       },
@@ -1409,7 +1882,8 @@
         "id": "cw-jaden",
         "name": "Jaden_MAN",
         "aliases": [
-          "jaden"
+          "jaden",
+          "jadens"
         ],
         "rarity": "Iron",
         "points": 30
@@ -1418,7 +1892,8 @@
         "id": "cw-shoebilly",
         "name": "ShoeBilly_",
         "aliases": [
-          "shoebilly"
+          "shoebillys",
+          "shoe billy underscore"
         ],
         "rarity": "Iron",
         "points": 30
@@ -1426,9 +1901,7 @@
       {
         "id": "cw-sarge",
         "name": "SargeLAW",
-        "aliases": [
-          "sarge law"
-        ],
+        "aliases": [],
         "rarity": "Gold",
         "points": 60
       },
@@ -1436,7 +1909,9 @@
         "id": "cw-reina",
         "name": "ReinaDrop",
         "aliases": [
-          "reina"
+          "reina",
+          "reinas",
+          "reina drops"
         ],
         "rarity": "Gold",
         "points": 60
@@ -1446,7 +1921,10 @@
         "name": "TheobaldTheBird",
         "aliases": [
           "theobald",
-          "theo"
+          "theo",
+          "theos",
+          "theobalds",
+          "theobald the birds"
         ],
         "rarity": "Copper",
         "points": 15
@@ -1454,28 +1932,36 @@
       {
         "id": "cw-fymada",
         "name": "Fymada",
-        "aliases": [],
+        "aliases": [
+          "fymadas"
+        ],
         "rarity": "Gold",
         "points": 60
       },
       {
         "id": "cw-codmaster",
         "name": "Codmaster",
-        "aliases": [],
+        "aliases": [
+          "codmasters"
+        ],
         "rarity": "Gold",
         "points": 60
       },
       {
         "id": "cw-twirps",
         "name": "Twirps",
-        "aliases": [],
+        "aliases": [
+          "twirp"
+        ],
         "rarity": "Diamond",
         "points": 85
       },
       {
         "id": "cw-teamkalal",
         "name": "TeamKalal",
-        "aliases": [],
+        "aliases": [
+          "team kalals"
+        ],
         "rarity": "Diamond",
         "points": 85
       },
@@ -1483,7 +1969,9 @@
         "id": "cw-danchogold",
         "name": "DanchoGold",
         "aliases": [
-          "dancho"
+          "dancho",
+          "danchos",
+          "dancho golds"
         ],
         "rarity": "Unstable",
         "points": 100
@@ -1500,7 +1988,9 @@
         "id": "term-flame",
         "name": "FlameFrags",
         "aliases": [
-          "flame"
+          "flame",
+          "flames",
+          "flamefrag"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -1509,7 +1999,11 @@
         "id": "term-skrilley",
         "name": "NotSkrilley",
         "aliases": [
-          "skrilley"
+          "skrilley",
+          "skrilly",
+          "skrilleys",
+          "notskrilly",
+          "not skrilleys"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -1518,7 +2012,8 @@
         "id": "term-lettuce",
         "name": "LettuceK",
         "aliases": [
-          "lettuce"
+          "lettuce",
+          "lettuces"
         ],
         "rarity": "Copper",
         "points": 15
@@ -1527,7 +2022,8 @@
         "id": "term-shoebilly",
         "name": "ShoeBilly_",
         "aliases": [
-          "shoebilly"
+          "shoebillys",
+          "shoe billy underscore"
         ],
         "rarity": "Copper",
         "points": 15
@@ -1535,7 +2031,9 @@
       {
         "id": "term-spongs",
         "name": "Spongs",
-        "aliases": [],
+        "aliases": [
+          "spong"
+        ],
         "rarity": "Copper",
         "points": 15
       },
@@ -1543,7 +2041,9 @@
         "id": "term-cloudwatch",
         "name": "Cloudwatch",
         "aliases": [
-          "cloud"
+          "cloud",
+          "clouds",
+          "cloudwatchs"
         ],
         "rarity": "Iron",
         "points": 30
@@ -1551,35 +2051,45 @@
       {
         "id": "term-flowtives",
         "name": "Flowtives",
-        "aliases": [],
+        "aliases": [
+          "flowtive"
+        ],
         "rarity": "Iron",
         "points": 30
       },
       {
         "id": "term-saparata",
         "name": "Saparata",
-        "aliases": [],
+        "aliases": [
+          "saparatas"
+        ],
         "rarity": "Iron",
         "points": 30
       },
       {
         "id": "term-bannerburger",
         "name": "BannerBurger",
-        "aliases": [],
+        "aliases": [
+          "banner burgers"
+        ],
         "rarity": "Gold",
         "points": 60
       },
       {
         "id": "term-waylonblade",
         "name": "Waylonblade",
-        "aliases": [],
+        "aliases": [
+          "waylonblades"
+        ],
         "rarity": "Gold",
         "points": 60
       },
       {
         "id": "term-paperlad",
         "name": "paperlad",
-        "aliases": [],
+        "aliases": [
+          "paperlads"
+        ],
         "rarity": "Gold",
         "points": 60
       },
@@ -1587,7 +2097,9 @@
         "id": "term-hungrysoup",
         "name": "Hungrysoup1293",
         "aliases": [
-          "hungry soup"
+          "hungry soup",
+          "hungry soups",
+          "hungrysoup1293s"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -1596,7 +2108,9 @@
         "id": "term-dreamroyal",
         "name": "DreamRoyal101",
         "aliases": [
-          "dream royal"
+          "dream royal",
+          "dream royals",
+          "dream royal101s"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -1604,9 +2118,7 @@
       {
         "id": "term-orioncat",
         "name": "OrionCat",
-        "aliases": [
-          "orion cat"
-        ],
+        "aliases": [],
         "rarity": "Diamond",
         "points": 85
       },
@@ -1614,7 +2126,9 @@
         "id": "term-morrow",
         "name": "Morr0w_",
         "aliases": [
-          "morrow"
+          "morrow",
+          "morr0ws",
+          "morrows"
         ],
         "rarity": "Gold",
         "points": 60
@@ -1623,7 +2137,11 @@
         "id": "term-antag",
         "name": "Antaggg",
         "aliases": [
-          "antag"
+          "antag",
+          "antags",
+          "antag g",
+          "antagggg",
+          "antagggs"
         ],
         "rarity": "Unstable",
         "points": 100
@@ -1632,7 +2150,9 @@
         "id": "term-alix",
         "name": "Alix49",
         "aliases": [
-          "alix"
+          "alix",
+          "alixs",
+          "alix49s"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -1649,7 +2169,9 @@
         "id": "dw-spoke",
         "name": "SpokeIsHere",
         "aliases": [
-          "spoke"
+          "spoke",
+          "spokes",
+          "spoke is heres"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -1658,7 +2180,9 @@
         "id": "dw-clown",
         "name": "ClownPierce",
         "aliases": [
-          "clown"
+          "clown",
+          "clowns",
+          "clown pierces"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -1667,7 +2191,9 @@
         "id": "dw-flame",
         "name": "FlameFrags",
         "aliases": [
-          "flame"
+          "flame",
+          "flames",
+          "flamefrag"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -1676,7 +2202,9 @@
         "id": "dw-parrot",
         "name": "ParrotX2",
         "aliases": [
-          "parrot"
+          "parrot",
+          "parrots",
+          "parrotx"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -1685,7 +2213,7 @@
         "id": "dw-saparata",
         "name": "Saparata",
         "aliases": [
-          "saparata"
+          "saparatas"
         ],
         "rarity": "Copper",
         "points": 15
@@ -1694,7 +2222,8 @@
         "id": "dw-lettuce",
         "name": "LettuceK",
         "aliases": [
-          "lettuce"
+          "lettuce",
+          "lettuces"
         ],
         "rarity": "Copper",
         "points": 15
@@ -1704,7 +2233,10 @@
         "name": "TheobaldTheBird",
         "aliases": [
           "theobald",
-          "theo"
+          "theo",
+          "theos",
+          "theobalds",
+          "theobald the birds"
         ],
         "rarity": "Copper",
         "points": 15
@@ -1713,7 +2245,9 @@
         "id": "dw-reina",
         "name": "ReinaDrop",
         "aliases": [
-          "reina"
+          "reina",
+          "reinas",
+          "reina drops"
         ],
         "rarity": "Iron",
         "points": 30
@@ -1722,7 +2256,9 @@
         "id": "dw-morrow",
         "name": "Morr0w_",
         "aliases": [
-          "morrow"
+          "morrow",
+          "morr0ws",
+          "morrows"
         ],
         "rarity": "Iron",
         "points": 30
@@ -1733,7 +2269,11 @@
         "aliases": [
           "skrilley",
           "skrilly",
-          "notskrilly"
+          "notskrilly",
+          "skrillys",
+          "skrilleys",
+          "notskrillys",
+          "not skrilleys"
         ],
         "rarity": "Gold",
         "points": 60
@@ -1742,7 +2282,9 @@
         "id": "dw-shelldon",
         "name": "Shelldon",
         "aliases": [
-          "shell"
+          "shell",
+          "shells",
+          "shelldons"
         ],
         "rarity": "Gold",
         "points": 60
@@ -1751,7 +2293,9 @@
         "id": "dw-birchington",
         "name": "Birchington",
         "aliases": [
-          "birch"
+          "birch",
+          "birchs",
+          "birchingtons"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -1760,7 +2304,9 @@
         "id": "dw-slicee",
         "name": "Slicee",
         "aliases": [
-          "slice"
+          "slice",
+          "slices",
+          "slicees"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -1769,7 +2315,8 @@
         "id": "dw-jumper",
         "name": "JumperWho",
         "aliases": [
-          "jumper"
+          "jumper",
+          "jumpers"
         ],
         "rarity": "Gold",
         "points": 60
@@ -1778,7 +2325,8 @@
         "id": "dw-wemmbu",
         "name": "Wemmbu",
         "aliases": [
-          "wemmbu"
+          "wembu",
+          "wemmbus"
         ],
         "rarity": "Copper",
         "points": 15
@@ -1787,7 +2335,8 @@
         "id": "dw-eggchan",
         "name": "Eggchan",
         "aliases": [
-          "egg"
+          "egg",
+          "eggchans"
         ],
         "rarity": "Iron",
         "points": 30
@@ -1796,7 +2345,9 @@
         "id": "ferrremc-myalrg59-rc751",
         "name": "FerrreMC_",
         "aliases": [
-          "ferre"
+          "ferre",
+          "ferres",
+          "ferremc"
         ],
         "rarity": "Gold",
         "points": 60
@@ -1805,7 +2356,8 @@
         "id": "emberrat-myalrg59-ni5hq",
         "name": "EmberRat",
         "aliases": [
-          "ember"
+          "ember",
+          "embers"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -1814,7 +2366,7 @@
         "id": "mugm-myalrg59-zrh0v",
         "name": "Mugm_",
         "aliases": [
-          "mugm"
+          "mugms"
         ],
         "rarity": "Gold",
         "points": 60
@@ -1825,8 +2377,11 @@
         "aliases": [
           "Minthara",
           "thara",
-          "th4ra",
-          "minth4ra"
+          "minth4ra",
+          "th4ras",
+          "tharas",
+          "minth4ras",
+          "mintharas"
         ],
         "rarity": "Gold",
         "points": 60
@@ -1835,7 +2390,10 @@
         "id": "commander-myals8yj-os6yz",
         "name": "Commander",
         "aliases": [
-          "underscore"
+          "underscore",
+          "commanders",
+          "underscores",
+          "the commander"
         ],
         "rarity": "Gold",
         "points": 60
@@ -1845,7 +2403,10 @@
         "name": "PestoPasta",
         "aliases": [
           "pesto",
-          "pasta"
+          "pasta",
+          "pastas",
+          "pestos",
+          "pesto pastas"
         ],
         "rarity": "Gold",
         "points": 60
@@ -1855,7 +2416,9 @@
         "name": "TorrinTheTitan",
         "aliases": [
           "torrin",
-          "triple t"
+          "triple t",
+          "torrins",
+          "torrin the titans"
         ],
         "rarity": "Gold",
         "points": 60
@@ -1864,7 +2427,9 @@
         "id": "atlasthebrave-mybqotoc-uhf25",
         "name": "AtlasTheBrave",
         "aliases": [
-          "atlas"
+          "atlas",
+          "atla",
+          "atlas the braves"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -1873,7 +2438,9 @@
         "id": "freyathewise-mybqotoc-8bg02",
         "name": "FreyaTheWise",
         "aliases": [
-          "freya"
+          "freya",
+          "freyas",
+          "freya the wises"
         ],
         "rarity": "Unstable",
         "points": 100
@@ -1881,9 +2448,7 @@
       {
         "id": "ten-mybrq4il-9c9zt",
         "name": "Ten",
-        "aliases": [
-          "ten"
-        ],
+        "aliases": [],
         "rarity": "Iron",
         "points": 30
       },
@@ -1893,7 +2458,11 @@
         "aliases": [
           "grim",
           "grimworks",
-          "grym"
+          "grym",
+          "grims",
+          "gryms",
+          "grimwork",
+          "grymwork"
         ],
         "rarity": "Gold",
         "points": 60
@@ -1910,7 +2479,13 @@
         "id": "named-gambit",
         "name": "Gambit",
         "aliases": [
-          "wemmbus mace"
+          "wemmbus mace",
+          "wemmbu's gambit",
+          "gambit mace",
+          "gambits",
+          "gambit maces",
+          "wemmbus maces",
+          "wemmbu's gambits"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -1919,7 +2494,13 @@
         "id": "named-crucible",
         "name": "Crucible",
         "aliases": [
-          "wemmbus other mace"
+          "wemmbus other mace",
+          "wemmbu's crucible",
+          "crucible mace",
+          "crucibles",
+          "crucible maces",
+          "wemmbu's crucibles",
+          "wemmbus other maces"
         ],
         "rarity": "Copper",
         "points": 15
@@ -1928,7 +2509,13 @@
         "id": "named-vengeance",
         "name": "Vengeance",
         "aliases": [
-          "spokes mace"
+          "spokes mace",
+          "spoke's vengeance",
+          "vengeance mace",
+          "vengeances",
+          "spokes maces",
+          "vengeance maces",
+          "spoke's vengeances"
         ],
         "rarity": "Copper",
         "points": 15
@@ -1937,7 +2524,7 @@
         "id": "named-manespear",
         "name": "Manespear",
         "aliases": [
-          "mane spear"
+          "manespears"
         ],
         "rarity": "Iron",
         "points": 30
@@ -1955,7 +2542,9 @@
         "id": "knightfall-myalever-zksqe",
         "name": "Knightfall",
         "aliases": [
-          "nightfall"
+          "nightfall",
+          "nightfalls",
+          "knightfalls"
         ],
         "rarity": "Gold",
         "points": 60
@@ -1964,7 +2553,13 @@
         "id": "incenerator-myalever-7e3n2",
         "name": "Incenerator",
         "aliases": [
-          "flamefrags mace"
+          "flamefrags mace",
+          "incinerator",
+          "incenerator mace",
+          "incenerators",
+          "incinerators",
+          "flamefrags maces",
+          "incenerator maces"
         ],
         "rarity": "Gold",
         "points": 60
@@ -1973,7 +2568,11 @@
         "id": "pyromania-myalever-j8sp0",
         "name": "Pyromania",
         "aliases": [
-          "flamefrags crossbow"
+          "flamefrags crossbow",
+          "pyromania crossbow",
+          "pyromanias",
+          "pyromania crossbows",
+          "flamefrags crossbows"
         ],
         "rarity": "Gold",
         "points": 60
@@ -1982,7 +2581,11 @@
         "id": "fragger-myalever-e6kgu",
         "name": "Fragger",
         "aliases": [
-          "flamefrags sword"
+          "flamefrags sword",
+          "fragger sword",
+          "fraggers",
+          "fragger swords",
+          "flamefrags swords"
         ],
         "rarity": "Iron",
         "points": 30
@@ -1991,7 +2594,11 @@
         "id": "sunder-myalever-3gkb5",
         "name": "Sunder",
         "aliases": [
-          "wemmbu sword"
+          "wemmbu sword",
+          "sunder sword",
+          "sunders",
+          "sunder swords",
+          "wemmbu swords"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -2000,7 +2607,11 @@
         "id": "nightrider-myalever-9kamp",
         "name": "Nightrider",
         "aliases": [
-          "wemmbus sword"
+          "wemmbus sword",
+          "nightrider sword",
+          "nightriders",
+          "wemmbus swords",
+          "nightrider swords"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -2008,14 +2619,18 @@
       {
         "id": "stab-shot-myalever-952r7",
         "name": "Stab Shot",
-        "aliases": [],
+        "aliases": [
+          "stab shots"
+        ],
         "rarity": "Gold",
         "points": 60
       },
       {
         "id": "nuke-shot-myalever-v237z",
         "name": "Nuke Shot",
-        "aliases": [],
+        "aliases": [
+          "nuke shots"
+        ],
         "rarity": "Gold",
         "points": 60
       },
@@ -2023,7 +2638,11 @@
         "id": "pigaxe-myalever-xe1qk",
         "name": "Pigaxe",
         "aliases": [
-          "spokes pickaxe"
+          "spokes pickaxe",
+          "pig pickaxe",
+          "pigaxes",
+          "pig pickaxes",
+          "spokes pickaxes"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2031,63 +2650,90 @@
       {
         "id": "executioner-myalever-s207d",
         "name": "Executioner",
-        "aliases": [],
+        "aliases": [
+          "executioners"
+        ],
         "rarity": "Gold",
         "points": 60
       },
       {
         "id": "karma-myalever-d6a04",
         "name": "Karma",
-        "aliases": [],
+        "aliases": [
+          "karmas"
+        ],
         "rarity": "Diamond",
         "points": 85
       },
       {
         "id": "anchor-myalever-p6hlv",
         "name": "Anchor",
-        "aliases": [],
+        "aliases": [
+          "anchors"
+        ],
         "rarity": "Diamond",
         "points": 85
       },
       {
         "id": "resolve-myalfqib-12i9r",
         "name": "Resolve",
-        "aliases": [],
+        "aliases": [
+          "resolves"
+        ],
         "rarity": "Diamond",
         "points": 85
       },
       {
         "id": "it-s-all-yours-myaliweo-aktw4",
         "name": "It's all yours",
-        "aliases": [],
+        "aliases": [
+          "it's all your"
+        ],
         "rarity": "Diamond",
         "points": 85
       },
       {
         "id": "ctrl-myaliweo-vysnp",
         "name": "Ctrl",
-        "aliases": [],
+        "aliases": [
+          "control",
+          "control key",
+          "ctrl key",
+          "ctrls",
+          "controls"
+        ],
         "rarity": "Gold",
         "points": 60
       },
       {
         "id": "alt-myaliweo-u0c10",
         "name": "Alt",
-        "aliases": [],
+        "aliases": [
+          "alt key",
+          "alternate key"
+        ],
         "rarity": "Iron",
         "points": 30
       },
       {
         "id": "del-myaliweo-razd8",
         "name": "Del",
-        "aliases": [],
+        "aliases": [
+          "delete",
+          "delete key",
+          "del key",
+          "deletes"
+        ],
         "rarity": "Gold",
         "points": 60
       },
       {
         "id": "esc-myaliweo-30pun",
         "name": "Esc",
-        "aliases": ["escape"],
+        "aliases": [
+          "escape",
+          "escapes"
+        ],
         "rarity": "Gold",
         "points": 60
       }
@@ -2104,7 +2750,11 @@
         "name": "Orbital Strike Cannon",
         "aliases": [
           "orbital cannon",
-          "orbital strike"
+          "orbital strike",
+          "strike cannon",
+          "orbital cannons",
+          "orbital strikes",
+          "orbital strike cannons"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -2113,7 +2763,10 @@
         "id": "machine-pearl-cannon",
         "name": "Pearl Cannon",
         "aliases": [
-          "pearl cannons"
+          "pearl cannons",
+          "ender pearl cannon",
+          "ender pearl cannons",
+          "pearl launcher"
         ],
         "rarity": "Copper",
         "points": 15
@@ -2122,7 +2775,9 @@
         "id": "machine-arrow-cannon",
         "name": "Arrow Cannon",
         "aliases": [
-          "arrow cannons"
+          "arrow cannons",
+          "arrow launcher",
+          "arrow launchers"
         ],
         "rarity": "Copper",
         "points": 15
@@ -2133,7 +2788,15 @@
         "aliases": [
           "orbital dog cannon",
           "dog cannon",
-          "wolf cannon"
+          "wolf cannon",
+          "dog summoning machine",
+          "wolf summoning cannon",
+          "dog cannons",
+          "wolf cannons",
+          "orbital dog cannons",
+          "dog summoning machines",
+          "wolf summoning cannons",
+          "wolf summoning machines"
         ],
         "rarity": "Iron",
         "points": 30
@@ -2143,7 +2806,9 @@
         "name": "Bomber Plane",
         "aliases": [
           "bomber planes",
-          "bomber"
+          "bomber",
+          "bombers",
+          "bombing plane"
         ],
         "rarity": "Iron",
         "points": 30
@@ -2153,7 +2818,10 @@
         "name": "Orbital Wither Cannon",
         "aliases": [
           "wither cannon",
-          "orbital wither"
+          "orbital wither",
+          "wither cannons",
+          "orbital withers",
+          "orbital wither cannons"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2162,7 +2830,10 @@
         "id": "machine-orbital-mob",
         "name": "Orbital Mob Cannon",
         "aliases": [
-          "mob cannon"
+          "mob cannon",
+          "mob cannons",
+          "orbital mob",
+          "orbital mob cannons"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -2173,7 +2844,15 @@
         "aliases": [
           "orbital automatic pearl launcher",
           "automatic pearl launching contraption",
-          "pearl launching contraption"
+          "pearl launching contraption",
+          "automatic ender pearl launcher",
+          "automatic ender pearl launching contraption",
+          "pearl launching contraptions",
+          "automatic ender pearl launchers",
+          "orbital automatic pearl launchers",
+          "automatic pearl launching contraptions",
+          "automatic ender pearl launching contraptions",
+          "orbital automatic pearl launching contraptions"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -2182,7 +2861,9 @@
         "id": "blimp-myaltqzl-r3tom",
         "name": "Blimp",
         "aliases": [
-          "airship"
+          "airship",
+          "blimps",
+          "airships"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2192,11 +2873,14 @@
         "name": "Nether Naval Warships",
         "aliases": [
           "nether ships",
+          "nether ship",
           "ships",
           "warships",
           "ship",
           "warship",
-          "boat"
+          "boat",
+          "boats",
+          "nether naval warship"
         ],
         "rarity": "Unstable",
         "points": 100
@@ -2207,7 +2891,14 @@
         "aliases": [
           "warden cannon",
           "warden orbital",
-          "warden"
+          "warden",
+          "warden orbital cannon",
+          "wardens",
+          "orbital warden",
+          "warden cannons",
+          "warden orbitals",
+          "orbital warden cannons",
+          "warden orbital cannons"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2216,7 +2907,10 @@
         "id": "orbital-turtle-cannon-mybk2k52-yzmlu",
         "name": "Orbital Turtle Cannon",
         "aliases": [
-          "turtle cannon"
+          "turtle cannon",
+          "orbital turtle",
+          "turtle cannons",
+          "orbital turtle cannons"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -2227,7 +2921,12 @@
         "aliases": [
           "nether tnt minecarts",
           "tnt minecarts",
-          "nether minecarts"
+          "nether minecarts",
+          "nether portal tnt minecart",
+          "tnt minecart",
+          "nether minecart",
+          "nether tnt minecart",
+          "portal tnt minecart"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -2237,7 +2936,12 @@
         "name": "The World Destroyer",
         "aliases": [
           "tens machine",
-          "ten"
+          "ten",
+          "world destroyer machine",
+          "tens machines",
+          "worlddestroyer",
+          "the world destroyers",
+          "world destroyer machines"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2246,7 +2950,8 @@
         "id": "player-launchers-mybro4ah-w14u4",
         "name": "Player Launchers",
         "aliases": [
-          "player launchers"
+          "player launcher",
+          "player cannon"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -2263,7 +2968,11 @@
         "id": "antaggg",
         "name": "Antaggg",
         "aliases": [
-          "antag"
+          "antag",
+          "antags",
+          "antag g",
+          "antagggg",
+          "antagggs"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -2272,7 +2981,9 @@
         "id": "arachn1d",
         "name": "Arachn1d",
         "aliases": [
-          "arachnid"
+          "arachnid",
+          "arachn1ds",
+          "arachnids"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2281,7 +2992,9 @@
         "id": "ashswag",
         "name": "Ashswag",
         "aliases": [
-          "ashswagg"
+          "ashswagg",
+          "ashswags",
+          "ashswaggs"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -2289,7 +3002,9 @@
       {
         "id": "boosfer",
         "name": "Boosfer",
-        "aliases": [],
+        "aliases": [
+          "boosfers"
+        ],
         "rarity": "Untrimmed",
         "points": 10
       },
@@ -2297,7 +3012,9 @@
         "id": "clownpierce",
         "name": "ClownPierce",
         "aliases": [
-          "clown"
+          "clown",
+          "clowns",
+          "clown pierces"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -2306,8 +3023,8 @@
         "id": "deputy-ace",
         "name": "Deputy Ace",
         "aliases": [
-          "deputy_ace",
-          "deputyace"
+          "deputy",
+          "deputyaces"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2316,7 +3033,8 @@
         "id": "ferremc",
         "name": "FerreMC",
         "aliases": [
-          "ferre"
+          "ferre",
+          "ferres"
         ],
         "rarity": "Copper",
         "points": 15
@@ -2326,7 +3044,8 @@
         "name": "Jaden_MAN",
         "aliases": [
           "jaden",
-          "jadenman"
+          "jadens",
+          "jadenmans"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -2335,7 +3054,8 @@
         "id": "jamatop",
         "name": "JamatoP",
         "aliases": [
-          "jamato"
+          "jamato",
+          "jamatos"
         ],
         "rarity": "Copper",
         "points": 15
@@ -2344,7 +3064,10 @@
         "id": "leow0ok",
         "name": "Leow0ok",
         "aliases": [
-          "leowook"
+          "leowook",
+          "leo",
+          "leow0oks",
+          "leowooks"
         ],
         "rarity": "Iron",
         "points": 30
@@ -2353,7 +3076,8 @@
         "id": "lettucek",
         "name": "LettuceK",
         "aliases": [
-          "lettuce"
+          "lettuce",
+          "lettuces"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -2362,7 +3086,11 @@
         "id": "mrcube6",
         "name": "MrCube6",
         "aliases": [
-          "mr cube"
+          "mr cube",
+          "cube",
+          "mr cubes",
+          "mr cube6s",
+          "mr cube six"
         ],
         "rarity": "Iron",
         "points": 30
@@ -2388,7 +3116,9 @@
       {
         "id": "saparata",
         "name": "Saparata",
-        "aliases": [],
+        "aliases": [
+          "saparatas"
+        ],
         "rarity": "Gold",
         "points": 60
       },
@@ -2396,7 +3126,8 @@
         "id": "sharpness",
         "name": "Sharpness",
         "aliases": [
-          "conexion"
+          "conexion",
+          "conexions"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2405,7 +3136,8 @@
         "id": "shoebilly",
         "name": "ShoeBilly_",
         "aliases": [
-          "shoebilly"
+          "shoebillys",
+          "shoe billy underscore"
         ],
         "rarity": "Copper",
         "points": 15
@@ -2415,7 +3147,9 @@
         "name": "TheG0dofWar",
         "aliases": [
           "thegodofwar",
-          "god of war"
+          "god of war",
+          "g0dofwar",
+          "thegodofwars"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -2424,8 +3158,8 @@
         "id": "truoriginal",
         "name": "TruOriginal",
         "aliases": [
-          "tru original",
-          "tru"
+          "tru",
+          "tru originals"
         ],
         "rarity": "Iron",
         "points": 30
@@ -2434,7 +3168,9 @@
         "id": "wifies",
         "name": "Wifies",
         "aliases": [
-          "twifies"
+          "twifies",
+          "wifie",
+          "twifie"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -2443,7 +3179,9 @@
         "id": "yungyx",
         "name": "Yungyx",
         "aliases": [
-          "yungy"
+          "yungy",
+          "yungys",
+          "yungyxs"
         ],
         "rarity": "Iron",
         "points": 30
@@ -2461,7 +3199,9 @@
         "id": "spokeishere-mybql81n-vutcx",
         "name": "SpokeIsHere",
         "aliases": [
-          "spoke"
+          "spoke",
+          "spokes",
+          "spoke is heres"
         ],
         "rarity": "Iron",
         "points": 30
@@ -2470,8 +3210,9 @@
         "id": "cloudwatch-mybql81n-0f9l9",
         "name": "CloudWatch",
         "aliases": [
-          "cloudwatch",
-          "cloud"
+          "cloud",
+          "clouds",
+          "cloudwatchs"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2481,7 +3222,8 @@
         "name": "WyLL_",
         "aliases": [
           "will",
-          "wyll"
+          "wills",
+          "wylls"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -2491,7 +3233,10 @@
         "name": "Fantst",
         "aliases": [
           "fanst",
-          "fants"
+          "fants",
+          "fant",
+          "fansts",
+          "fantsts"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -2501,7 +3246,10 @@
         "name": "Baablu",
         "aliases": [
           "bablu",
-          "babloo"
+          "babloo",
+          "bablus",
+          "baablus",
+          "babloos"
         ],
         "rarity": "Unstable",
         "points": 100
@@ -2510,7 +3258,9 @@
         "id": "agyle-mybqtpgn-ssv03",
         "name": "Agyle",
         "aliases": [
-          "agile"
+          "agile",
+          "agiles",
+          "agyles"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -2519,7 +3269,9 @@
         "id": "theoathbinder-mybqu2e0-0lexq",
         "name": "TheOathBinder",
         "aliases": [
-          "oathbinder"
+          "oathbinder",
+          "oathbinders",
+          "the oath binders"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2538,8 +3290,10 @@
         "aliases": [
           "george",
           "george jr",
-          "George jr",
-          "geourge Junior"
+          "geourge Junior",
+          "georges",
+          "george juniors",
+          "geourge juniors"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2549,7 +3303,8 @@
         "name": "Raphael",
         "aliases": [
           "rafael",
-          "raphael"
+          "rafaels",
+          "raphaels"
         ],
         "rarity": "Iron",
         "points": 30
@@ -2557,9 +3312,7 @@
       {
         "id": "sky-my96np31-p10ny",
         "name": "Sky",
-        "aliases": [
-          "sky"
-        ],
+        "aliases": [],
         "rarity": "Iron",
         "points": 30
       },
@@ -2567,7 +3320,7 @@
         "id": "ashen-my96np31-8vfep",
         "name": "Ashen",
         "aliases": [
-          "ashen"
+          "ashens"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -2576,7 +3329,7 @@
         "id": "helios-my96np31-053bz",
         "name": "Helios",
         "aliases": [
-          "helios"
+          "helio"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -2585,7 +3338,7 @@
         "id": "dingus-my96np31-ul8e8",
         "name": "Dingus",
         "aliases": [
-          "dingus"
+          "dingu"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2594,7 +3347,7 @@
         "id": "morasha-my96np32-32zg6",
         "name": "Morasha",
         "aliases": [
-          "morasha"
+          "morashas"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -2603,7 +3356,7 @@
         "id": "orcchop-my96np32-ycfto",
         "name": "OrcChop",
         "aliases": [
-          "orcchop"
+          "orcchops"
         ],
         "rarity": "Unstable",
         "points": 100
@@ -2625,7 +3378,14 @@
           "invis",
           "invis mafia",
           "the invis mafia",
-          "the mafia"
+          "the mafia",
+          "invis mafia storyline",
+          "invi",
+          "mafias",
+          "the mafias",
+          "invis mafias",
+          "the invis mafias",
+          "invis mafia storylines"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -2636,7 +3396,8 @@
         "aliases": [
           "law",
           "the law",
-          "LAW"
+          "law storyline",
+          "law storylines"
         ],
         "rarity": "Copper",
         "points": 15
@@ -2646,7 +3407,9 @@
         "name": "Exploit Arc",
         "aliases": [
           "exploit",
-          "exploits"
+          "exploits",
+          "exploit storyline",
+          "exploit storylines"
         ],
         "rarity": "Iron",
         "points": 30
@@ -2656,7 +3419,9 @@
         "name": "Empire Arc",
         "aliases": [
           "empire",
-          "empires"
+          "empires",
+          "empire storyline",
+          "empire storylines"
         ],
         "rarity": "Iron",
         "points": 30
@@ -2666,7 +3431,12 @@
         "name": "The Director Arc",
         "aliases": [
           "director",
-          "wifies"
+          "wifies",
+          "director storyline",
+          "wifie",
+          "directors",
+          "directorarc",
+          "director storylines"
         ],
         "rarity": "Copper",
         "points": 15
@@ -2675,7 +3445,10 @@
         "id": "treasure-arc-my96rjtj-c8uwc",
         "name": "Treasure Arc",
         "aliases": [
-          "treasure"
+          "treasure",
+          "treasure storyline",
+          "treasures",
+          "treasure storylines"
         ],
         "rarity": "Iron",
         "points": 30
@@ -2685,7 +3458,12 @@
         "name": "Pirates Arc",
         "aliases": [
           "pirates",
-          "the pirates"
+          "the pirates",
+          "pirate arc",
+          "pirates storyline",
+          "pirate",
+          "the pirate",
+          "pirates storylines"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2694,7 +3472,9 @@
         "id": "bat-arc-my96s92i-pqnfv",
         "name": "BAT Arc",
         "aliases": [
-          "bat"
+          "bat",
+          "bat storyline",
+          "bat storylines"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2703,7 +3483,10 @@
         "id": "power-arc-my96wqfz-jxgvk",
         "name": "Power Arc",
         "aliases": [
-          "power"
+          "power",
+          "power storyline",
+          "powers",
+          "power storylines"
         ],
         "rarity": "Iron",
         "points": 30
@@ -2713,7 +3496,11 @@
         "name": "Secret Base Arc",
         "aliases": [
           "secret base",
-          "base"
+          "base",
+          "secret base storyline",
+          "bases",
+          "secret bases",
+          "secret base storylines"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -2723,7 +3510,11 @@
         "name": "Fake Identity Arc",
         "aliases": [
           "secret identity",
-          "invisible knight"
+          "invisible knight",
+          "fake identity storyline",
+          "secret identitys",
+          "invisible knights",
+          "fake identity storylines"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2732,7 +3523,10 @@
         "id": "kingdoms-arc-my96wqfz-e1hiw",
         "name": "Kingdoms Arc",
         "aliases": [
-          "kingdoms"
+          "kingdoms",
+          "kingdoms storyline",
+          "kingdom",
+          "kingdoms storylines"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2741,7 +3535,10 @@
         "id": "rebirth-arc-my96wqfz-skeq1",
         "name": "Rebirth Arc",
         "aliases": [
-          "rebirth"
+          "rebirth",
+          "rebirth storyline",
+          "rebirths",
+          "rebirth storylines"
         ],
         "rarity": "Unstable",
         "points": 100
@@ -2750,7 +3547,10 @@
         "id": "exile-arc-my96wqfz-mgnhi",
         "name": "Exile Arc",
         "aliases": [
-          "exile"
+          "exile",
+          "exile storyline",
+          "exiles",
+          "exile storylines"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -2759,7 +3559,10 @@
         "id": "prison-arc-my96wqfz-ups1u",
         "name": "Prison Arc",
         "aliases": [
-          "prison"
+          "prison",
+          "prison storyline",
+          "prisons",
+          "prison storylines"
         ],
         "rarity": "Iron",
         "points": 30
@@ -2768,7 +3571,10 @@
         "id": "warriors-arc-my96wqfz-nw6jp",
         "name": "Warriors Arc",
         "aliases": [
-          "warriors"
+          "warriors",
+          "warriors storyline",
+          "warrior",
+          "warriors storylines"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -2778,7 +3584,9 @@
         "name": "Missing Players",
         "aliases": [
           "missing players arc",
-          "missing players"
+          "missing players storyline",
+          "missing player",
+          "missing players storylines"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2789,7 +3597,13 @@
         "aliases": [
           "end civ",
           "end civ arc",
-          "end civilisation"
+          "end civilisation",
+          "end civilization arc",
+          "end civilisation storyline",
+          "end civilization storyline",
+          "end civilisations",
+          "end civilisation storylines",
+          "end civilization storylines"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -2799,7 +3613,11 @@
         "name": "Purgatory Arc",
         "aliases": [
           "purgatory",
-          "null prison"
+          "null prison",
+          "purgatory storyline",
+          "purgatorys",
+          "null prisons",
+          "purgatory storylines"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2808,7 +3626,9 @@
         "id": "civil-war-my96yg0h-mvagj",
         "name": "Civil War",
         "aliases": [
-          "civil war"
+          "civil war arc",
+          "civil war storyline",
+          "civil war storylines"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2817,9 +3637,13 @@
         "id": "dimensional-war-my96yg0h-bo5sm",
         "name": "Dimensional War",
         "aliases": [
-          "dimensional war",
           "dimensional",
-          "dimension"
+          "dimension",
+          "dimensional war arc",
+          "dimensional war storyline",
+          "dimensions",
+          "dimensionals",
+          "dimensional war storylines"
         ],
         "rarity": "Iron",
         "points": 30
@@ -2828,7 +3652,10 @@
         "id": "farlands-arc-my96yg0h-4287m",
         "name": "Farlands Arc",
         "aliases": [
-          "farlands"
+          "farlands",
+          "farlands storyline",
+          "farland",
+          "farlands storylines"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2845,7 +3672,7 @@
         "id": "test-my93pkqz-e4n1p",
         "name": "Spawn",
         "aliases": [
-          "spawn"
+          "spawns"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -2854,7 +3681,10 @@
         "id": "capital-city-my97cu22-eh351",
         "name": "Capital City",
         "aliases": [
-          "capital city"
+          "the capital",
+          "capital",
+          "the capitals",
+          "capital citys"
         ],
         "rarity": "Iron",
         "points": 30
@@ -2863,7 +3693,9 @@
         "id": "old-capital-city-my97cu22-vubld",
         "name": "Old Capital City",
         "aliases": [
-          "old capital city"
+          "old capital",
+          "old capitals",
+          "old capital citys"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2872,7 +3704,9 @@
         "id": "merchant-city-my97cu22-h9gmu",
         "name": "Merchant City",
         "aliases": [
-          "merchant"
+          "merchant",
+          "merchants",
+          "merchant citys"
         ],
         "rarity": "Copper",
         "points": 15
@@ -2883,7 +3717,11 @@
         "aliases": [
           "end base",
           "end castle",
-          "minutetech end base"
+          "minutetech end base",
+          "end bases",
+          "end castles",
+          "minute's end bases",
+          "minutetech end bases"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2892,7 +3730,9 @@
         "id": "highwater-city-my97cu22-mls1z",
         "name": "Highwater City",
         "aliases": [
-          "highwater"
+          "highwater",
+          "highwaters",
+          "highwater citys"
         ],
         "rarity": "Iron",
         "points": 30
@@ -2901,8 +3741,9 @@
         "id": "newtopia-my97cu22-c52rk",
         "name": "Newtopia",
         "aliases": [
-          "newtopia",
-          "utopia"
+          "utopia",
+          "utopias",
+          "newtopias"
         ],
         "rarity": "Iron",
         "points": 30
@@ -2912,7 +3753,10 @@
         "name": "Horace's Kingdom",
         "aliases": [
           "horace kingdom",
-          "horace"
+          "horace",
+          "horaces",
+          "horace kingdoms",
+          "horace's kingdoms"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2921,7 +3765,7 @@
         "id": "purgatory-my97cu22-6sho3",
         "name": "Purgatory",
         "aliases": [
-          "purgatory"
+          "purgatorys"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2930,7 +3774,9 @@
         "id": "steampunk-city-my97cu22-g52bh",
         "name": "Steampunk City",
         "aliases": [
-          "steampunk"
+          "steampunk",
+          "steampunks",
+          "steampunk citys"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2940,7 +3786,10 @@
         "name": "House of Clown",
         "aliases": [
           "clown house",
-          "clown's house"
+          "clown's house",
+          "clown houses",
+          "clown's houses",
+          "house of clowns"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -2949,9 +3798,9 @@
         "id": "law-hq-my97cu22-qnz77",
         "name": "Law HQ",
         "aliases": [
-          "lawhq",
-          "law hq",
-          "law headquarters"
+          "law headquarters",
+          "lawhqs",
+          "law headquarter"
         ],
         "rarity": "Iron",
         "points": 30
@@ -2960,8 +3809,7 @@
         "id": "law-base-my97cu22-q55qk",
         "name": "Law Base",
         "aliases": [
-          "law base",
-          "lawbase"
+          "lawbases"
         ],
         "rarity": "Iron",
         "points": 30
@@ -2970,7 +3818,7 @@
         "id": "null-capital-my97cu22-4l4ve",
         "name": "Null Capital",
         "aliases": [
-          "null capital"
+          "null capitals"
         ],
         "rarity": "Iron",
         "points": 30
@@ -2980,7 +3828,10 @@
         "name": "Tomb of the Mafia",
         "aliases": [
           "tomb",
-          "mafia tomb"
+          "mafia tomb",
+          "tombs",
+          "mafia tombs",
+          "tomb of the mafias"
         ],
         "rarity": "Gold",
         "points": 60
@@ -2989,8 +3840,9 @@
         "id": "jaden-s-castle-my97cu22-vnsbq",
         "name": "Jaden's Castle",
         "aliases": [
-          "jadens castle",
-          "jaden castle"
+          "jaden castle",
+          "jaden castles",
+          "jadens castles"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -2999,7 +3851,7 @@
         "id": "atlantis-my97cu22-1ag69",
         "name": "Atlantis",
         "aliases": [
-          "atlantis"
+          "atlanti"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -3008,7 +3860,9 @@
         "id": "the-black-market-my97cu22-rq9jf",
         "name": "The Black Market",
         "aliases": [
-          "black market"
+          "black market",
+          "black markets",
+          "the black markets"
         ],
         "rarity": "Unstable",
         "points": 100
@@ -3017,9 +3871,11 @@
         "id": "soulkeeper-s-castle-my97cu22-f52bn",
         "name": "Soulkeeper's Castle",
         "aliases": [
-          "soulkeepers castle",
           "soulkeepers",
-          "soulkeeper castle"
+          "soulkeeper castle",
+          "soulkeeper",
+          "soulkeeper castles",
+          "soulkeepers castles"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -3028,7 +3884,9 @@
         "id": "the-forge-my97cu22-g5m0y",
         "name": "The Forge",
         "aliases": [
-          "forge"
+          "forge",
+          "forges",
+          "the forges"
         ],
         "rarity": "Gold",
         "points": 60
@@ -3037,7 +3895,7 @@
         "id": "respite-myahi46m-f63pu",
         "name": "Respite",
         "aliases": [
-          "respite"
+          "respites"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -3046,8 +3904,9 @@
         "id": "citadel-myahi46m-gd8dc",
         "name": "Citadel",
         "aliases": [
-          "citadel",
-          "atheneum"
+          "atheneum",
+          "citadels",
+          "atheneums"
         ],
         "rarity": "Gold",
         "points": 60
@@ -3056,7 +3915,7 @@
         "id": "the-tomb-myahi46m-wa80o",
         "name": "The Tomb",
         "aliases": [
-          "the tomb"
+          "the tombs"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -3067,7 +3926,10 @@
         "aliases": [
           "wheat civ",
           "wheat civilisation",
-          "bread"
+          "bread",
+          "breads",
+          "wheat kingdoms",
+          "wheat civilisations"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3077,7 +3939,10 @@
         "name": "Fort Feather",
         "aliases": [
           "fort",
-          "feather"
+          "feather",
+          "forts",
+          "feathers",
+          "fort feathers"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3086,7 +3951,9 @@
         "id": "ironclad-city-myahi46m-mbrx8",
         "name": "Ironclad City",
         "aliases": [
-          "ironclad"
+          "ironclad",
+          "ironclads",
+          "ironclad citys"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3095,8 +3962,9 @@
         "id": "fort-magma-myahi46m-kp3hd",
         "name": "Fort Magma",
         "aliases": [
-          "fort magma",
-          "magma"
+          "magma",
+          "magmas",
+          "fort magmas"
         ],
         "rarity": "Gold",
         "points": 60
@@ -3107,7 +3975,12 @@
         "aliases": [
           "forest",
           "ghost forest",
-          "echo forest"
+          "echo forest",
+          "forests",
+          "snowyforest",
+          "echo forests",
+          "ghost forests",
+          "the snowy forests"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -3116,7 +3989,7 @@
         "id": "proton-myahi46m-5cjw3",
         "name": "Proton",
         "aliases": [
-          "proton"
+          "protons"
         ],
         "rarity": "Gold",
         "points": 60
@@ -3125,8 +3998,11 @@
         "id": "terminus-myahi46n-awp9b",
         "name": "Terminus",
         "aliases": [
-          "terminus",
-          "cindercrest prison"
+          "cindercrest prison",
+          "terminu",
+          "the terminus",
+          "terminus prison",
+          "cindercrest prisons"
         ],
         "rarity": "Gold",
         "points": 60
@@ -3137,7 +4013,11 @@
         "aliases": [
           "arachnid",
           "cave kingdom",
-          "caves"
+          "caves",
+          "cave",
+          "arachnids",
+          "cave kingdoms",
+          "kingdom of the cave"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3146,7 +4026,7 @@
         "id": "paragon-myahi46n-ecn1f",
         "name": "Paragon",
         "aliases": [
-          "paragon"
+          "paragons"
         ],
         "rarity": "Gold",
         "points": 60
@@ -3155,7 +4035,9 @@
         "id": "northern-council-myahi46n-s8fyg",
         "name": "Northern Council",
         "aliases": [
-          "northern"
+          "northern",
+          "northerns",
+          "northern councils"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3164,7 +4046,8 @@
         "id": "mafia-base-myahi46n-ntoyw",
         "name": "Mafia Base",
         "aliases": [
-          "mafia hq"
+          "mafia hq",
+          "mafia bases"
         ],
         "rarity": "Gold",
         "points": 60
@@ -3173,7 +4056,9 @@
         "id": "farlands-city-myahi46n-9px0c",
         "name": "Farlands City",
         "aliases": [
-          "farlands"
+          "farlands",
+          "farland",
+          "farlands citys"
         ],
         "rarity": "Gold",
         "points": 60
@@ -3185,7 +4070,11 @@
           "zam city",
           "zam civ",
           "princezam",
-          "princezam civilisation"
+          "princezam civilisation",
+          "zam citys",
+          "princezams",
+          "prince zam citys",
+          "princezam civilisations"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3194,7 +4083,9 @@
         "id": "capitol-city-myahi46n-3fomn",
         "name": "Capitol City",
         "aliases": [
-          "capitol"
+          "capitol",
+          "capitols",
+          "capitol citys"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -3204,7 +4095,10 @@
         "name": "Wraith's Island",
         "aliases": [
           "wraith",
-          "wraith island"
+          "wraith island",
+          "wraiths",
+          "wraith islands",
+          "wraith's islands"
         ],
         "rarity": "Gold",
         "points": 60
@@ -3215,7 +4109,9 @@
         "aliases": [
           "jaden",
           "jaden civ",
-          "jadenman civ"
+          "jadenman civ",
+          "jadens",
+          "pirate citys"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3224,7 +4120,9 @@
         "id": "warden-empire-myahi46n-aymup",
         "name": "Warden Empire",
         "aliases": [
-          "warden"
+          "warden",
+          "wardens",
+          "warden empires"
         ],
         "rarity": "Gold",
         "points": 60
@@ -3233,7 +4131,9 @@
         "id": "the-underworld-mybjzdzl-8v3g6",
         "name": "The Underworld",
         "aliases": [
-          "underworld"
+          "underworld",
+          "underworlds",
+          "the underworlds"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3242,7 +4142,7 @@
         "id": "spire-mybjzdzl-4ga7p",
         "name": "Spire",
         "aliases": [
-          "spire"
+          "spires"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -3251,7 +4151,9 @@
         "id": "clown-s-prison-mybjzdzl-5we56",
         "name": "Clown's Prison",
         "aliases": [
-          "clown mining prison"
+          "clown mining prison",
+          "clown's prisons",
+          "clown mining prisons"
         ],
         "rarity": "Gold",
         "points": 60
@@ -3268,7 +4170,9 @@
         "id": "branzycraft-mybrk744-q2xuq",
         "name": "BranzyCraft",
         "aliases": [
-          "Branzy"
+          "Branzy",
+          "branzys",
+          "branzy crafts"
         ],
         "rarity": "Copper",
         "points": 15
@@ -3277,7 +4181,8 @@
         "id": "jadenman-mybrk744-xs7cq",
         "name": "JadenMAN",
         "aliases": [
-          "jaden"
+          "jaden",
+          "jadens"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -3287,7 +4192,8 @@
         "name": "Saparata",
         "aliases": [
           "saps",
-          "saparata"
+          "sap",
+          "saparatas"
         ],
         "rarity": "Copper",
         "points": 15
@@ -3296,7 +4202,10 @@
         "id": "4blaze-mybrk744-71cyj",
         "name": "4Blaze",
         "aliases": [
-          "blaze"
+          "blaze",
+          "blazes",
+          "4 blazes",
+          "fourblaze"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3305,7 +4214,9 @@
         "id": "arachn1d-mybrk744-tonnq",
         "name": "Arachn1d",
         "aliases": [
-          "arachnid"
+          "arachnid",
+          "arachn1ds",
+          "arachnids"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3315,7 +4226,10 @@
         "name": "PestoPasta2009",
         "aliases": [
           "pesto",
-          "pasta"
+          "pasta",
+          "pastas",
+          "pestos",
+          "pesto pasta2009s"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3324,7 +4238,7 @@
         "id": "boomie-mybrk744-9peai",
         "name": "Boomie",
         "aliases": [
-          "boomie"
+          "boomies"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3334,8 +4248,8 @@
         "name": "como_squad",
         "aliases": [
           "como",
-          "comosquad",
-          "como squad"
+          "comos",
+          "comosquads"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -3345,7 +4259,10 @@
         "name": "Deanthebean9",
         "aliases": [
           "dean",
-          "dean the bean"
+          "dean the bean",
+          "deans",
+          "deanthebean9s",
+          "dean the beans"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3354,8 +4271,9 @@
         "id": "wifies-mybrk744-m2nfo",
         "name": "Wifies",
         "aliases": [
-          "wifies",
-          "twifies"
+          "twifies",
+          "wifie",
+          "twifie"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -3364,7 +4282,7 @@
         "id": "spepticle-mybrk744-yqa6r",
         "name": "Spepticle",
         "aliases": [
-          "spepticle"
+          "spepticles"
         ],
         "rarity": "Copper",
         "points": 15
@@ -3374,7 +4292,8 @@
         "name": "Deputy_Ace",
         "aliases": [
           "deputy",
-          "ace"
+          "ace",
+          "deputys"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3383,7 +4302,8 @@
         "id": "v3n0m-mybrk744-cgt95",
         "name": "V3N0M",
         "aliases": [
-          "venom"
+          "venom",
+          "venoms"
         ],
         "rarity": "Gold",
         "points": 60
@@ -3392,7 +4312,7 @@
         "id": "mistrul-mybrk744-b76gb",
         "name": "Mistrul",
         "aliases": [
-          "mistrul"
+          "mistruls"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3402,8 +4322,7 @@
         "name": "DrMae",
         "aliases": [
           "mae",
-          "doctor mae",
-          "dr mae"
+          "doctor mae"
         ],
         "rarity": "Gold",
         "points": 60
@@ -3413,7 +4332,10 @@
         "name": "DukeVael",
         "aliases": [
           "vael",
-          "duke"
+          "duke",
+          "dukes",
+          "vaels",
+          "duke vaels"
         ],
         "rarity": "Gold",
         "points": 60
@@ -3422,7 +4344,9 @@
         "id": "found2-mybrk744-qbjxv",
         "name": "Found2",
         "aliases": [
-          "found"
+          "found",
+          "founds",
+          "found2s"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -3432,8 +4356,8 @@
         "name": "GeeGeeGamer",
         "aliases": [
           "gee gee",
-          "geegee",
-          "gee gee gamer"
+          "geegees",
+          "gee gee gamers"
         ],
         "rarity": "Gold",
         "points": 60
@@ -3442,7 +4366,7 @@
         "id": "gunter-mybrk744-4wnyk",
         "name": "Gunter",
         "aliases": [
-          "gunter"
+          "gunters"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -3453,7 +4377,6 @@
         "aliases": [
           "hey",
           "hey _bio",
-          "hey bio",
           "hey b10",
           "b10"
         ],
@@ -3465,9 +4388,9 @@
         "name": "IhaveNoM1c",
         "aliases": [
           "no mic",
-          "nomic",
           "i have no mic",
-          "ihavenomic"
+          "nomics",
+          "ihavenomics"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -3478,7 +4401,11 @@
         "aliases": [
           "imajestic",
           "rose",
-          "irose. majestic rose"
+          "irose. majestic rose",
+          "roses",
+          "imajestics",
+          "imajestic roses",
+          "irose. majestic roses"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -3487,7 +4414,7 @@
         "id": "lakerek-mybrk744-bksvm",
         "name": "Lakerek",
         "aliases": [
-          "lakerek"
+          "lakereks"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3498,7 +4425,10 @@
         "aliases": [
           "leo",
           "leowook",
-          "leowo0k"
+          "leowo0k",
+          "leow0oks",
+          "leowo0ks",
+          "leowooks"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3507,7 +4437,9 @@
         "id": "sargeraxby-mybrk744-6a12e",
         "name": "SargeRaxby_",
         "aliases": [
-          "raxby"
+          "raxby",
+          "raxbys",
+          "sarge raxbys"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3516,7 +4448,9 @@
         "id": "kamp3-mybrk744-9r6n9",
         "name": "Kamp3",
         "aliases": [
-          "kamp"
+          "kamp",
+          "kamps",
+          "kamp3s"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -3525,7 +4459,9 @@
         "id": "marlowww-mybrk744-3ppbb",
         "name": "Marlowww",
         "aliases": [
-          "marlow"
+          "marlow",
+          "marlows",
+          "marlowwws"
         ],
         "rarity": "Gold",
         "points": 60
@@ -3533,14 +4469,18 @@
       {
         "id": "nufuli-mybrk744-00ied",
         "name": "Nufuli",
-        "aliases": [],
+        "aliases": [
+          "nufulis"
+        ],
         "rarity": "Gold",
         "points": 60
       },
       {
         "id": "naparizel-mybrk744-glyf2",
         "name": "Naparizel",
-        "aliases": [],
+        "aliases": [
+          "naparizels"
+        ],
         "rarity": "Gold",
         "points": 60
       },
@@ -3548,7 +4488,9 @@
         "id": "ouroboroid-mybrk744-d7kno",
         "name": "Ouroboroid",
         "aliases": [
-          "oroboroid"
+          "oroboroid",
+          "oroboroids",
+          "ouroboroids"
         ],
         "rarity": "Gold",
         "points": 60
@@ -3558,7 +4500,8 @@
         "name": "TheLobsterMan",
         "aliases": [
           "lobster man",
-          "lobster"
+          "lobster",
+          "lobsters"
         ],
         "rarity": "Gold",
         "points": 60
@@ -3573,7 +4516,9 @@
       {
         "id": "rasplin-mybrk744-fqe9k",
         "name": "Rasplin",
-        "aliases": [],
+        "aliases": [
+          "rasplins"
+        ],
         "rarity": "Gold",
         "points": 60
       },
@@ -3581,7 +4526,9 @@
         "id": "rejoicin-mybrk744-n7n6r",
         "name": "Rejoicin",
         "aliases": [
-          "rejoice"
+          "rejoice",
+          "rejoices",
+          "rejoicins"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3589,7 +4536,9 @@
       {
         "id": "salvationism-mybrk744-fta87",
         "name": "Salvationism",
-        "aliases": [],
+        "aliases": [
+          "salvationisms"
+        ],
         "rarity": "Gold",
         "points": 60
       },
@@ -3597,7 +4546,7 @@
         "id": "shelldon-mybrk744-9f7lj",
         "name": "Shelldon",
         "aliases": [
-          "shelldon"
+          "shelldons"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -3606,7 +4555,7 @@
         "id": "snowlicker-mybrk744-y3gal",
         "name": "SnowLicker_",
         "aliases": [
-          "snow licker"
+          "snow lickers"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3616,7 +4565,10 @@
         "name": "TeamKalal",
         "aliases": [
           "kalal",
-          "caleb"
+          "caleb",
+          "calebs",
+          "kalals",
+          "team kalals"
         ],
         "rarity": "Diamond",
         "points": 85
@@ -3625,7 +4577,9 @@
         "id": "the-oroboros-mybrk744-ccxbs",
         "name": "The_Oroboros",
         "aliases": [
-          "oroboros"
+          "oroboros",
+          "oroboro",
+          "the oroboro"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3636,7 +4590,8 @@
         "aliases": [
           "god of war",
           "the god of war",
-          "thegodofwar"
+          "g0dofwar",
+          "thegodofwars"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3647,7 +4602,8 @@
         "aliases": [
           "triple t",
           "torrin",
-          "torrin the titan"
+          "torrins",
+          "torrin the titans"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3656,7 +4612,8 @@
         "id": "truoriginal-mybrk744-c5qp5",
         "name": "TruOriginal",
         "aliases": [
-          "tru"
+          "tru",
+          "tru originals"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3666,7 +4623,9 @@
         "name": "__Venthatguy",
         "aliases": [
           "vent",
-          "vent that guy"
+          "vent that guy",
+          "vents",
+          "venthatguys"
         ],
         "rarity": "Iron",
         "points": 30
@@ -3675,7 +4634,8 @@
         "id": "zoe444-mybrk744-ueffw",
         "name": "Zoe444",
         "aliases": [
-          "zoe"
+          "zoe",
+          "zoe444s"
         ],
         "rarity": "Gold",
         "points": 60
@@ -3684,7 +4644,8 @@
         "id": "infamousjj-mybrk744-dcsaz",
         "name": "InfamousJJ",
         "aliases": [
-          "infamous"
+          "infamous",
+          "infamou"
         ],
         "rarity": "Unstable",
         "points": 100

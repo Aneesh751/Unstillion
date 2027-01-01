@@ -34,7 +34,5 @@ https://unstable-universe-mc.fandom.com/wiki/Unstable_Universe_Wiki
 
 ## DISCLAIMER
 
-All questions and answers have been **manually coded in** by me, they **are not checked, verified or autocompleted with AI**, so some of your answers might not be accepted if they're
-not in the answer bank, or if you spell them wrong or with a different variation/alias. I have tried to include checks for as many aliases as possible.
-Answers are **not** case sensitive
+Questions and accepted answers are maintained in the question bank, so some answers may be missing if they are not in the bank or are entered with a different spelling or alias. Answers are not case sensitive.
 

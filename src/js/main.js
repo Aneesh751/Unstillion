@@ -4,10 +4,6 @@ import {
   validateQuestionBank
 } from './modules/questions.js?bank-source';
 import { normalise, findAnswer } from './modules/answers.js';
-import {
-  answerCheckerEnabled,
-  checkUnmatchedAnswer
-} from './modules/answer-checker.js';
 import { store } from './modules/storage.js';
 import { loadRaritySubtitles } from './modules/rarity-subtitles.js';
 
@@ -18,7 +14,6 @@ const VIEWS = ['home', 'game', 'results', 'records'];
 let runQuestions = [], questionIndex = 0, totalScore = 0;
 let timerId = null, deadline = 0, secondsLeft = 25, questionResults = [], sessionAnswers = 0;
 let isRunning = false, isTransitioning = false, transitionTimeout = null;
-let answerCheckController = null, isCheckingAnswer = false;
 let raritySubtitles = loadRaritySubtitles();
 
 function safeText(value) {
@@ -37,12 +32,6 @@ function todayKey() {
   const month = String(date.getMonth() + 1).padStart(2, '0');
   const day = String(date.getDate()).padStart(2, '0');
   return `${date.getFullYear()}-${month}-${day}`;
-}
-
-function cancelAnswerCheck() {
-  answerCheckController?.abort();
-  answerCheckController = null;
-  isCheckingAnswer = false;
 }
 
 function updateVideoSoundToggle() {
@@ -106,7 +95,6 @@ function startDailyDive() {
   loadQuestion();
 }
 function loadQuestion() {
-  cancelAnswerCheck();
   clearInterval(timerId);
   clearTimeout(transitionTimeout);
   isTransitioning = false;
@@ -136,9 +124,9 @@ function tick() {
   $('#timer-wrap').classList.toggle('urgent', secondsLeft <= 5);
   if (secondsLeft <= 0) endQuestion('time');
 }
-async function submitAnswer(event) {
+function submitAnswer(event) {
   event?.preventDefault();
-  if (!isRunning || isTransitioning || isCheckingAnswer) return;
+  if (!isRunning || isTransitioning) return;
   if (Date.now() >= deadline) {
     endQuestion('time');
     return;
@@ -151,53 +139,14 @@ async function submitAnswer(event) {
     return;
   }
   const question = runQuestions[questionIndex];
-  let match = findAnswer(question, submittedAnswer);
-  let checkFailed = false;
-
-  if (!match && answerCheckerEnabled) {
-    const requestController = new AbortController();
-    answerCheckController = requestController;
-    isCheckingAnswer = true;
-    answerField.disabled = true;
-    $('#answer-submit').disabled = true;
-    setFeedback('Checking answer…', 'neutral');
-
-    try {
-      const answerId = await checkUnmatchedAnswer(question.id, submittedAnswer, {
-        signal: requestController.signal
-      });
-
-      if (!isRunning || isTransitioning || runQuestions[questionIndex] !== question) return;
-      if (Date.now() >= deadline) {
-        endQuestion('time');
-        return;
-      }
-
-      match = question.answers.find(answer => answer.id === answerId) || null;
-    } catch (error) {
-      if (error.name === 'AbortError') return;
-      console.error('Unable to check the answer with AI.', error);
-      setFeedback('AI CHECK UNAVAILABLE · TRY AGAIN', 'neutral');
-      checkFailed = true;
-    } finally {
-      if (answerCheckController === requestController) {
-        answerCheckController = null;
-      }
-      isCheckingAnswer = false;
-      if (isRunning && !isTransitioning && runQuestions[questionIndex] === question) {
-        answerField.disabled = false;
-        $('#answer-submit').disabled = false;
-      }
-    }
-  }
-
+  const match = findAnswer(question, submittedAnswer);
   if (!isRunning || isTransitioning || runQuestions[questionIndex] !== question) return;
   if (Date.now() >= deadline) {
     endQuestion('time');
     return;
   }
   if (!match) {
-    if (!checkFailed) setFeedback('Not accepted. Try another answer.', 'error');
+    setFeedback('Not accepted. Try another answer.', 'error');
     answerField.select();
     return;
   }
@@ -265,7 +214,6 @@ function showDiveReveal(answer, exactMatch = true) {
 function endQuestion(reason) {
   if (isTransitioning || !isRunning) return;
   isTransitioning = true;
-  cancelAnswerCheck();
   clearInterval(timerId);
   if (reason === 'time') {
     questionResults.push({ question: runQuestions[questionIndex], answer: null, score: 0 });
@@ -339,7 +287,6 @@ function updateRecords() {
   $('#record-last').textContent = record.lastDate || 'NO COMPLETED DIVES';
 }
 function leaveGame() {
-  cancelAnswerCheck();
   clearInterval(timerId);
   clearTimeout(transitionTimeout);
   isRunning = false;
