@@ -73,7 +73,6 @@ function isValidMatch(result, candidates) {
 }
 
 async function askGemini(question, submittedAnswer, candidates, env) {
-  const allowedAnswerIds = candidates.map(answer => answer.id);
   const endpoint = new URL(
     `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(env.GEMINI_MODEL || DEFAULT_MODEL)}:generateContent`
   );
@@ -120,10 +119,7 @@ async function askGemini(question, submittedAnswer, candidates, env) {
           type: 'OBJECT',
           properties: {
             match: { type: 'BOOLEAN' },
-            answerId: {
-              type: 'STRING',
-              enum: ['', ...allowedAnswerIds]
-            }
+            answerId: { type: 'STRING' }
           },
           required: ['match', 'answerId']
         }
@@ -132,7 +128,14 @@ async function askGemini(question, submittedAnswer, candidates, env) {
   });
 
   if (!response.ok) {
-    console.error('Gemini answer check failed with status:', response.status);
+    const errorBody = await response.json().catch(() => null);
+    const providerMessage = typeof errorBody?.error?.message === 'string'
+      ? errorBody.error.message.slice(0, 500)
+      : 'No provider error message.';
+    console.error('Gemini answer check failed:', {
+      status: response.status,
+      message: providerMessage
+    });
     const error = new Error(response.status === 429
       ? 'The AI answer checker is temporarily rate-limited.'
       : 'The AI answer checker could not complete the request.');
