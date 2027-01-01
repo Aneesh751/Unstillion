@@ -487,7 +487,8 @@
         "aliases": [
           "protection enchant glitch",
           "protection combination",
-          "glitched armour sets"
+          "glitched armour sets",
+          "all protection type armour"
         ],
         "rarity": "Untrimmed",
         "points": 10
@@ -2086,7 +2087,7 @@
       {
         "id": "esc-myaliweo-30pun",
         "name": "Esc",
-        "aliases": [],
+        "aliases": ["escape"],
         "rarity": "Gold",
         "points": 60
       }

@@ -1,46 +1,40 @@
-# Unstellion — Version 3
+# Unstellion - UnstableSMP Krillion
 
-A browser-based Unstable Universe rarity game. Version 3 keeps the native HTML/CSS/JavaScript module structure and the JSON-driven question bank.
+there's a minecraft krillion but no unstablesmp krillion so i decided to make one
+don't take this too seriously, this was just a random side project i decided to make
 
-## Run locally
+**NOT AFFILIATED, ENDORSED OR SPONSORED BY KRILLION, MOJANG OR THE UNSTABLE CREATORS**
 
-Serve this folder over HTTP (do not open `index.html` directly from the filesystem):
-
-```bash
-python -m http.server 8000
-```
-
-Open <http://localhost:8000>.
+Credit for the background video goes to  ‪@ForcePlayzz‬ (https://www.youtube.com/@ForcePlayzz)
 
 ## Gameplay
 
-- Each Daily Dive randomly selects seven unique questions from the full bank in `src/data/questions.json`.
-- Each question has a 25-second timer and accepts one valid answer. An accepted answer triggers the armor rarity upgrade reveal before the next prompt.
-- Incorrect and empty answers do not end the question; the timer continues.
-- Rarity tiers are Untrimmed, Copper, Iron, Gold, Diamond and Unstable; Unstable is limited to one answer per question.
-- Points are awarded based on answer rarity and contribute to the final score.
-- Daily Dive records are stored locally in the browser.
+- Same as normal krillion, one go a day, 7 questions daily, more points for greater answers
+- Results are stored **only** locally on your browser, no database so data isn't sent anywhere
 
-## Expanding the question bank
+## IMPORTANT - READ THIS.
 
-Edit `src/data/questions.json` to add or update questions and accepted answers. The built-in bank is loaded by `src/js/modules/questions.js`; the game samples seven unique prompts from the bank and requires at least seven complete questions. Each answer's rarity sets its point value automatically; a question can have at most one Unstable answer.
+**THERE ARE NOT INFINITE QUESTIONS**
 
-See [`QUESTION_BANK_GUIDE.md`](./QUESTION_BANK_GUIDE.md) for the JSON template and rarity point table. The current bank contains 17 prompts; add further verified lore entries to make the pool larger and increase run variety.
+Unlike krillion, which has a virtually infinite number of possible questions and answers, UnstableSMP knowledge and lore is obviously limited
+Because of this, questions and possible answers to them are also limited
 
-## Project structure
+Currently, there are 17 questions in the question bank, and anywhere from 10-50 possible answers for each
 
-- `index.html` — landing page, daily gameplay, results and records views
-- `src/css/main.css` — shared visual system
-- `src/css/game.css` — landing page, focused gameplay and rarity reveal styling
-- `src/js/main.js` — random run selection, timers, scoring, rarity reveals and navigation
-- `src/js/modules/answers.js` — exact and alias matching
-- `src/js/modules/questions.js` — question-bank import and validation
-- `src/js/modules/rarity-subtitles.js` — saved rarity-subtitle loading
-- `src/js/modules/storage.js` — defensive local storage and prototype-record migration
-- `src/data/questions.json` — editable question and answer bank
+**I will be adding new questions and answers regularly** but you should **expect to encounter repeated questions**
 
-## Notes
+Because of this, unlike Krillion where you can view all possible answers, I've left out that feature so even if a question repeats, you can't just know all the rare answers
+for it so the next time you get the question, its not "spoilt" for you
 
-- No backend, account, build step or JavaScript framework is required.
-- Lore entries and rarity assignments should be checked and expanded by the project owner; no unverified entries are generated automatically.
-- Google Fonts are loaded remotely; system fallbacks remain available offline.
+## KNOWLEDGE POOL
+
+- Data, lore, names, etc. for this have been referenced from UnstableSMP communities around Discord, along with the main wiki:
+
+https://unstable-universe-mc.fandom.com/wiki/Unstable_Universe_Wiki
+
+## DISCLAIMER
+
+All questions and answers have been **manually coded in** by me, they **are not checked, verified or autocompleted with AI**, so some of your answers might not be accepted if they're
+not in the answer bank, or if you spell them wrong or with a different variation/alias. I have tried to include checks for as many aliases as possible.
+Answers are **not** case sensitive
+
