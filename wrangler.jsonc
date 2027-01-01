@@ -4,7 +4,7 @@
   "compatibility_date": "2026-12-31",
   "workers_dev": true,
   "vars": {
-    "ALLOWED_ORIGIN": "https://aneesh751.github.io/",
+    "ALLOWED_ORIGIN": "https://aneesh751.github.io",
     "GEMINI_MODEL": "gemini-3.8-flash"
   },
   "secrets": {
