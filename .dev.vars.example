@@ -1,0 +1,2 @@
+GEMINI_API_KEY=replace-with-your-local-development-key
+ALLOWED_ORIGIN=http://localhost:8000
